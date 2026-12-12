@@ -52,7 +52,15 @@ export default function App() {
       {health && !health.ollama && <Banner kind="ollama" />}
       <main className="flex-1">{tab === "ask" ? <Ask settings={settings} /> : <Experiments />}</main>
       <footer className="mt-10 border-t pt-3 text-xs text-muted-foreground">
-        Research demo, not medical advice. Answers come from 20,000 PubMed abstracts and small local models, and the claim checker makes mistakes.
+        Research demo, not medical advice. Answers come from 20,000 PubMed abstracts and small local models, and the claim checker makes mistakes.{" "}
+        <a
+          href="https://github.com/eshdobhal/groundcheck-rag"
+          target="_blank"
+          rel="noreferrer"
+          className="underline hover:text-foreground"
+        >
+          Source on GitHub
+        </a>
       </footer>
     </div>
   )
