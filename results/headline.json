@@ -1,0 +1,22 @@
+{
+ "model": "llama3.2:3b",
+ "retriever": "dense",
+ "n": 300,
+ "answers_flagged_first": 0.9733333333333334,
+ "answers_flagged_served": 0.8581081081081081,
+ "abstained": 0.5066666666666666,
+ "verified": 0.30666666666666664,
+ "regenerated": 0.18666666666666668,
+ "acc_first": 0.6466666666666666,
+ "acc_abstain_wrong": 0.31333333333333335,
+ "acc_served": 0.6351351351351351,
+ "macro_f1_first": 0.47961124989872816,
+ "acc_change_abstain_wrong": -0.3333333333333333,
+ "acc_change_ci95": [
+  -0.39,
+  -0.27666666666666667
+ ],
+ "gen_s_single_attempt": 5.940869565217392,
+ "gen_s_with_regeneration": 11.317692307692308,
+ "mean_gen_s_all": 9.668799999999994
+}

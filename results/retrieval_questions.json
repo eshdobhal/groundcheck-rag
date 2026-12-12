@@ -1,0 +1,23 @@
+{
+  "bm25": {
+    "recall@1": 0.854,
+    "recall@5": 0.948,
+    "recall@10": 0.966,
+    "mrr@10": 0.8941,
+    "ms_per_question": 70
+  },
+  "dense": {
+    "recall@1": 0.946,
+    "recall@5": 0.983,
+    "recall@10": 0.984,
+    "mrr@10": 0.9622,
+    "ms_per_question": 12
+  },
+  "hybrid": {
+    "recall@1": 0.907,
+    "recall@5": 0.969,
+    "recall@10": 0.982,
+    "mrr@10": 0.9331,
+    "ms_per_question": 592
+  }
+}

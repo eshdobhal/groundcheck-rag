@@ -1,0 +1,50 @@
+# Single source of truth for every tunable in GroundCheck.
+seed: 42
+
+paths:
+  data_dir: data
+  raw_dir: data/raw          # git-ignored downloads
+  index_dir: data/index      # git-ignored FAISS / BM25 indexes
+  cache_dir: data/cache      # retrieval + embedding caches
+  results_dir: results
+
+models:
+  llms: [phi4-mini, qwen2.5:1.5b, llama3.2:3b]   # confirmed in Phase 3
+  ollama_url: http://localhost:11434
+  embedder: BAAI/bge-small-en-v1.5
+  reranker: BAAI/bge-reranker-base
+  nli: cross-encoder/nli-deberta-v3-base
+
+device:
+  embedder: cuda
+  reranker: cuda             # switch to cpu if CUDA out-of-memory
+  checker: cuda
+  fp16: true
+
+paraphrase_model: llama3.2:3b   # rewords the questions once; fixed so the file is reproducible
+
+retrieval:
+  k: 5
+  candidates: 50             # per retriever before fusion / rerank
+  chunk_tokens: 510          # bge max input is 512 incl. [CLS]/[SEP]; abstracts median ~327 tokens
+  chunk_overlap: 0.15
+  rrf_k: 60
+
+generation:
+  temperature: 0
+  max_tokens: 400
+  num_ctx: 6144
+
+checker:
+  profile: halueval          # which pair below the pipeline uses
+  thresholds:                # both tuned by python -m scripts.eval_checker, never on test data
+    halueval:                # tuned on HaluEval dev (short answers vs knowledge snippet)
+      tau_entail: 0.17
+      tau_contra: 0.98
+    ragtruth:                # tuned on a RAGTruth QA *train* sample (multi-sentence answers vs passages)
+      tau_entail: 0.05       # at the lower edge of the search grid: no threshold separates well here
+      tau_contra: 0.9
+
+mitigation:
+  enabled: true
+  max_regenerations: 1

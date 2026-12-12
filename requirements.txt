@@ -1,0 +1,19 @@
+--extra-index-url https://download.pytorch.org/whl/cu130
+datasets==5.2.0
+faiss-cpu==1.16.1
+numpy==2.2.6
+pytest==9.2.0
+PyYAML==6.0.4
+rank-bm25==0.2.2
+requests==2.34.2
+sentence-transformers==6.3.0
+torch==2.14.1+cu130
+tqdm==4.70.1
+transformers==5.20.2
+protobuf==7.37.0
+sentencepiece==0.2.3
+fastapi==0.162.5
+uvicorn==0.54.0
+httpx==0.29.0
+matplotlib==3.10.9
+pillow==12.3.0

@@ -1,0 +1,425 @@
+{
+ "sizes": {
+  "retrieval_miss": 4,
+  "wrong_verdict_gold_retrieved": 70,
+  "flagged_high_overlap": 99,
+  "flagged_low_overlap": 265,
+  "regen_unchanged": 67,
+  "abstained_but_first_verdict_right": 46
+ },
+ "retrieval_miss": [
+  {
+   "question": "Is there an intrauterine influence on obesity?",
+   "gold": "no",
+   "verdict_first": "yes",
+   "status": "verified",
+   "gold_retrieved": false,
+   "answer": "Evidence suggests that intrauterine factors, such as weight change between pregnancies, can influence obesity-related outcomes. Women who lost weight between pregnancies had an increased risk of preterm delivery and small for gestational age births, while those who gained weight were at higher risk for conditions like pre-eclampsia and large for gestational age births [1]. Additionally, obesity at first pregnancy was linked to larger weight gains or losses in subsequent pregnancies [1].",
+   "passages": [
+    "BACKGROUND: The inter-pregnancy period is considered a teachable moment when women are receptive to weight- management guidance aimed at optimising pregnancy outcome in subsequent pregnancies. In population based studies inter-pregnancy weight change is associated with several adverse pregnancy outcomes but the impact on placental size is unknown. METHODS: The association between inter-pregnancy weight change and the primary risk of adverse pregnancy outcomes in the second pregnancy was investigated in 12,740 women with first two consecutive deliveries at a single hospital using logistic regression. RESULTS: Compared with women who were weight stable, weight loss (>1BMI unit) between pregnan",
+    "OBJECTIVE: To characterise Chorionic Plate Artery (CPA) function in maternal obesity, and investigate whether leptin exposure reproduces the obese CPA phenotype in normal-BMI women. METHODS: CPA responses to the thromboxane-A(2) mimetic U46619 (pre/post leptin incubation), to the nitric oxide donor sodium nitroprusside (SNP) and the occurrence of tone oscillations (pre/post leptin incubation) were assessed in 46 term placentas from women of normal (18.5-24.9) or obese (>30) Body Mass Index (BMI). METHODS: Area Under the dose response Curve (AUC), maximum response (V(max)), sensitivity (EC(50)) to U46619 (pre/post leptin) and SNP; average vessel tone, oscillation amplitude and frequency (pre/"
+   ]
+  },
+  {
+   "question": "Can the prognosis of polymyalgia rheumatica be predicted at disease onset?",
+   "gold": "yes",
+   "verdict_first": "no",
+   "status": "abstained",
+   "gold_retrieved": false,
+   "answer": "The provided evidence does not contain information about the prognosis of polymyalgia rheumatica at disease onset. Therefore, it is not possible to predict the prognosis of polymyalgia rheumatica based on the given passages.",
+   "passages": [
+    "OBJECTIVES: To assess the percentage of patients that fulfill the American College of Rheumatology (ACR) 1990 as well as the ACR 2010 classification criteria, to evaluate whether there is a correlation between tender points and the Widespread Pain Index (WPI) as well as signs and symptoms that predict a fibromyalgia (FM) subtype and to identify those which have greater impact on functioning. MATERIALS AND METHODS: We performed a cross-sectional comparative study of 206 patients with previous clinical diagnosis of FM. The studied variables were age, sex, years of disease, tender points, control points, WPI, Symptom Severity Score, subtype of FM, presence of other rheumatic disorders and the F",
+    "OBJECTIVE: To determine whether magnetic resonance imaging (MRI) evidence of tendinopathy in early rheumatoid arthritis (RA) could be used to predict the course of tendon involvement in later disease and specifically the risk of tendon rupture. METHODS: The occurrence, pattern, and progression of tendinopathy were studied prospectively over 6 years in a cohort of patients who had presented with RA. Of 42 patients enrolled, full MRI and clinical data were available for 31 at 6 years. MRI scans of the dominant wrist were scored for tendinopathy by 2 radiologists using a validated system. These data were compared with MRI synovitis, erosion scores, and disease activity measures. Prognostic fact"
+   ]
+  },
+  {
+   "question": "Lloyd-Davies position with Trendelenburg--a disaster waiting to happen?",
+   "gold": "yes",
+   "verdict_first": "maybe",
+   "status": "verified",
+   "gold_retrieved": false,
+   "answer": "Lloyd-Davies position with Trendelenburg is not explicitly discussed in the provided passages. Therefore, there is insufficient evidence to determine whether it is a disaster waiting to happen.",
+   "passages": [
+    "BACKGROUND: Strategies to prevent the extinction of the trauma surgeon have focused on increasing the operative potential by including nontrauma general surgery emergencies. Although providing comprehensive emergent surgical care by the trauma service may seem novel, our institution has embraced this concept for the past 25 years. Recent discussions on the future of trauma surgery stimulated us to review our experience as a possible model for the future trauma and acute care surgeon. METHODS: We reviewed operative logs for 2002 and 2003 at our urban academic Level I trauma center. Six surgeons participate equally in call that covers trauma and nontrauma general surgical, thoracic, and vascul",
+    "BACKGROUND: The aim of this study was to compare complications in children operated for posterior fossa tumours in the sitting position with those in the prone position. METHODS: We retrospectively assessed the perioperative course of posterior fossa tumour (PFT) surgery according to the operating position. Sixty children were operated in the sitting position (SP) and 19 in the prone position (PP). Preoperative data were not different between groups. RESULTS: Patients in the PP group received a larger median (95% confidence interval) volume of intraoperative blood transfusion than patients in the SP group [200 (20-325) versus 0 (0-80) ml, P=0.04]. Intraoperative complications, as well as sev"
+   ]
+  },
+  {
+   "question": "Is it better to be big?",
+   "gold": "no",
+   "verdict_first": "maybe",
+   "status": "regenerated",
+   "gold_retrieved": false,
+   "answer": "The evidence does not provide a clear conclusion on whether it is better to be big. While there is a positive association between overweight and obesity with the risk of testicular germ cell cancer in young men, the overall comparison of BMI categories in GCC patients and controls did not reveal any significant difference. Additionally, the study found that young men with higher BMI had a significantly increased risk of GCC compared to controls. However, the relationship between body size and other health outcomes, such as low back pain, is complex and influenced by various factors.",
+   "passages": [
+    "OBJECTIVE: To investigate lay peoples' knowledge of health risks of overweight, accuracy of self-perception of body weight and perceived benefits of weight loss. METHOD: A nine item questionnaire was administered to a cross sectional survey of adults in metropolitan shopping centres, height and weight were measured. RESULTS: Two hundred and nine (57% female) adults completed the survey. Thirty eight percent had a healthy BMI (18.5-24.9), 38% were overweight (BMI 25-29.9) and a further 22% were obese (BMI>30). However only 46% perceived themselves 'overweight', 50% considered themselves 'just about right' and 4% considered themselves 'underweight'. Of those with a BMI of 25 or greater 28% con",
+    "BACKGROUND: Patient reported outcome studies are extremely valuable. We hypothesize that breast reduction surgery has a high satisfaction rate, and that body mass index (BMI), and the amount of breast tissue removed would not alter this outcome. The purpose of this study was to determine if there is an improvement in the quality of life in patients undergoing breast reduction surgery, and whether breast volume or patient size influences this outcome. METHODS: A retrospective chart review was performed on 600 consecutive patients at a single institution from 2000 to 2010. Patients were mailed The Breast Q questionnaire to complete. Demographic, surgical, and clinical data were collected and e"
+   ]
+  }
+ ],
+ "wrong_verdict_gold_retrieved": [
+  {
+   "question": "Are sports medicine journals relevant and applicable to practitioners and athletes?",
+   "gold": "no",
+   "verdict_first": "maybe",
+   "status": "verified",
+   "gold_retrieved": true,
+   "answer": "Sports medicine journals often focus on sports science rather than the treatment of injuries and medical conditions, with many studies using healthy sedentary subjects instead of injured athletes [1]. This suggests that while the research is relevant to understanding sports performance and health, its direct applicability to treating injuries may be limited.",
+   "passages": [
+    "OBJECTIVE: To examine the evidence base of sports medicine research and assess how relevant and applicable it is to everyday practice. METHODS: Original research articles, short reports, and case reports published in four major sport and exercise medicine journals were studied and classified according to the main topic of study and type of subjects used. RESULTS: The most common topic was sports science, and very few studies related to the treatment of injuries and medical conditions. The majority of published articles used healthy subjects sampled from the sedentary population, and few studies have been carried out on injured participants.",
+    "BACKGROUND: Most articles in clinical journals are not appropriate for direct application by individual clinicians. OBJECTIVE: To create a second order of clinical peer review for journal articles to determine which articles are most relevant for specific clinical disciplines. METHODS: A 2-stage prospective observational study in which research staff reviewed all issues of over 110 (number has varied slightly as new journals were added or discarded from review but number has always been over 110) clinical journals and selected each article that met critical appraisal criteria from January 2003 through the present. Practicing physicians were recruited from around the world, excluding Northern"
+   ]
+  },
+  {
+   "question": "Is there awareness of pharmaceutical expenditure in the reformed primary care system?",
+   "gold": "no",
+   "verdict_first": "yes",
+   "status": "verified",
+   "gold_retrieved": true,
+   "answer": "The study aimed to evaluate the effectiveness of providing pharmacy expenditure information to primary care doctors to raise awareness of pharmaceutical costs [1]. A significant difference was found between the actual pharmaceutical expenditure and doctors' estimates.",
+   "passages": [
+    "OBJECTIVE: To evaluate the effectiveness of feeding information on pharmacy back to primary care doctors in order to create awareness (knowledge) of pharmaceutical expenditure (PE). DESIGN: Retrospective cross-sectional study, through personal interview. SETTING: Reformed PC, Sabadell, Barcelona. PARTICIPANTS: The 80 PC doctors working with primary care teams. INTERVENTIONS: As the personal feed-back on PE, each doctor was asked for the PE generated during 1997 and the mean cost of prescriptions to active and pensioner patients. The statistical test used was the t test to compare means for paired data, with p<0.05 the required level of significance. RESULTS: Out of the total doctors intervie",
+    "OBJECTIVE: To determine the cost of 46 commonly used investigations and therapies and to assess British Columbia family doctors' awareness of these costs. DESIGN: Mailed survey asking about costs of 23 investigations and 23 therapies relevant to family practice. A random sample of 600 doctors was asked to report their awareness of costs and to estimate costs of the 46 items. SETTING: British Columbia. PARTICIPANTS: Six hundred family physicians. MAIN OUTCOME MEASURES: Estimates within 25% of actual cost were considered correct. Associations between cost awareness and respondents'characteristics (eg, sex, practice location) were sought. Degree of error in estimates was also assessed. RESULTS:"
+   ]
+  },
+  {
+   "question": "Evaluation of pediatric VCUG at an academic children's hospital: is the radiographic scout image necessary?",
+   "gold": "no",
+   "verdict_first": "maybe",
+   "status": "verified",
+   "gold_retrieved": true,
+   "answer": "The necessity of a radiographic scout image prior to contrast agent instillation in pediatric VCUG is questioned. The study found no clinically significant or management-changing findings on scout images and no radiopaque urinary tract calculi or concerning incidental findings. The average effective radiation dose from scout images was low across age groups. However, the scout image did not contribute management-changing information.",
+   "passages": [
+    "BACKGROUND: There is heterogeneity in how pediatric voiding cystourethrography (VCUG) is performed. Some institutions, including our own, obtain a radiographic scout image prior to contrast agent instillation. OBJECTIVE: To demonstrate that the radiographic scout image does not augment VCUG interpretation or contribute management-changing information but nonetheless carries a non-negligible effective dose. MATERIALS AND METHODS: We evaluated 181 children who underwent VCUG in 2012, with an age breakdown of less than 1 year (56 children), 1-5 years (66 children), 6-10 years (43 children) and 11-18 years (16 children), with a mean age of 4.0 years. We investigated patient demographics, clinica",
+    "BACKGROUND: Paediatric non-accidental injury is a considerable health problem, and imaging plays a fundamental role in its assessment. Since the introduction of joint guidelines published by the Royal College of Radiologists (RCR) and Royal College of Paediatrics and Child Health (RCPCH) in 2008, there has been a concerted effort to adopt a consensus approach to imaging in this area in the United Kingdom. OBJECTIVE: This study aims to establish current practice amongst European Society of Paediatric Radiology (ESPR) members within their institutions with regards to the use of imaging in suspected non-accidental injury. METHODS: A web-based survey was created and circulated to all active ESPR"
+   ]
+  },
+  {
+   "question": "Does occupational nuclear power plant radiation affect conception and pregnancy?",
+   "gold": "yes",
+   "verdict_first": "maybe",
+   "status": "verified",
+   "gold_retrieved": true,
+   "answer": "Occupational nuclear power plant radiation does not appear to affect male fecundity, as there were no differences in exposure frequency between sterile and fertile groups and no correlation between radiation dose and abnormal spermiograms [1]. However, there is no direct evidence provided in the given passages about the impact of occupational nuclear power plant radiation on female conception and pregnancy.",
+   "passages": [
+    "OBJECTIVES: To determine the effect of occupational exposure in a nuclear power plant in Griefswald, Germany on male and female fecundity. METHODS: The frequency of men and women exposed to ionizing radiation through work in a nuclear power plant among 270 infertile couples was retrospectively compared to a control fertile population using a pair-matched analysis. The total cumulative equivalent radiation dose was determined. In addition, the spermiograms of the male partners in both groups were compared and correlated to the degree of exposure. RESULTS: No differences were noted in the frequency of nuclear power plant exposure between sterile and fertile groups. There was a higher rate of a",
+    "BACKGROUND: Particulate air pollution has been linked to an increased risk of cardiovascular disease and cancer. Animal studies have shown that inhalation of air particulates induces mutations in the male germline. Expanded simple tandem repeat (ESTR) loci in mice are sensitive markers of mutagenic effects on male germ cells resulting from environmental exposures; however, female germ cells have received little attention. Oocytes may be vulnerable during stages of active cell division (e.g., during fetal development). Accordingly, an increase in germline ESTR mutations in female mice prenatally exposed to radiation has previously been reported. Here we investigate the effects of nanoparticle"
+   ]
+  },
+  {
+   "question": "Do inhaled corticosteroids affect perception of dyspnea during bronchoconstriction in asthma?",
+   "gold": "yes",
+   "verdict_first": "maybe",
+   "status": "verified",
+   "gold_retrieved": true,
+   "answer": "Inhaled corticosteroids (ICS) appear to reduce the perception of dyspnea during bronchoconstriction in asthma patients, as indicated by lower VAS scores in ICS-treated groups compared to ICS-naive groups [1]. However, the effect of ICS on dyspnea perception specifically during bronchoconstriction induced by methacholine is not directly addressed in the provided evidence.",
+   "passages": [
+    "BACKGROUND: Some of the disagreements on the perception of dyspnea (PD) during bronchoconstriction in asthma patients could depend on the interrelationships among the following: (1) the influence of baseline airflow obstruction on the patient's ability to detect any further increase in airway resistance; (2) the effect of eosinophilic inflammation on the airway; (3) bronchial hyperresponsiveness (BHR); and (4) the effect of inhaled corticosteroids (ICSs). OBJECTIVE: We hypothesized that if the inflammation of the airway wall influences to some extent and in some way the PD in asthma patients, ICSs reverse the effect of airway inflammation on the PD. METHODS: We studied 100 asthma patients wh",
+    "BACKGROUND: Inhaled corticosteroids (ICS) are the most effective anti-inflammatory agents available for the treatment of asthma but they produce only modest effects on airway inflammation and non-specific bronchial hyperresponsiveness (BHR). However, little is known about the possibility that treatment with ICS might cause additional protection on BHR to inhaled tachykinins such as neurokinin A (NKA). OBJECTIVE: Therefore, we compared the effects of beclomethasone dipropionate (BDP) on the degree of BHR to inhaled histamine and NKA in a double-blind, controlled, cross-over study of asthmatic patients. METHODS: Patients attended the laboratory before and after each 6 weeks treatment period to"
+   ]
+  }
+ ],
+ "flagged_high_overlap": [
+  {
+   "question": "Rectal cancer threatening or affecting the prostatic plane: is partial prostatectomy oncologically adequate?",
+   "gold": "maybe",
+   "verdict_first": "maybe",
+   "status": "abstained",
+   "gold_retrieved": true,
+   "answer": "Partial prostatectomy after preoperative chemoradiotherapy for rectal cancer threatening or affecting the prostatic plane results in a free anterior circumferential resection margin (CRM) in all cases, but it also causes intra-operative urethral damage in 36.4% of patients, leading to a urinary fistula in 18.2% of cases [1].",
+   "passages": [
+    "METHOD: A multicentre, retrospective study was conducted of patients with rectal cancer threatening or affecting the prostatic plane, but not the bladder, judged by magnetic resonance imaging (MRI). The use of preoperative chemoradiotherapy and the type of urologic resection were correlated with the status of the pathological circumferential resection margin (CRM) and local recurrence. RESULTS: A consecutive series of 126 men with rectal cancer threatening (44) or affecting (82) the prostatic plane on preoperative staging and operated with local curative intent between 1998 and 2010 was analysed. In patients who did not have chemoradiotherapy but had a preoperative threatened anterior margin",
+    "OBJECTIVE: To investigate a putative increased risk of rectal cancer subsequent to prostatic radiotherapy. METHODS: In an analysis of the Surveillance, Epidemiology, and End Results registry, we compared men who had radiotherapy for prostatic carcinoma with those treated surgically and those treated with neither modality. Kaplan-Meier analyses for the time to failure from rectal cancer were performed between age-matched subgroups of the three cohorts. Cox proportional hazards analyses were performed to ascertain what influences might affect the incidence of subsequent rectal cancer. RESULTS: In all, 33,831 men were irradiated, 167,607 were treated surgically, and 36,335 received neither moda"
+   ],
+   "claim": "Partial prostatectomy after preoperative chemoradiotherapy for rectal cancer threatening or affecting the prostatic plane results in a free anterior circumferential resection margin (CRM) in all cases, but it also causes intra-operative urethral damage in 36.4% of patients, leading to a urinary fistula in 18.2% of cases [1].",
+   "label": "contradicted",
+   "entailment": 0.0045,
+   "overlap": 0.9
+  },
+  {
+   "question": "Do symptoms matter when considering patients for phase I clinical trials?",
+   "gold": "yes",
+   "verdict_first": "maybe",
+   "status": "abstained",
+   "gold_retrieved": true,
+   "answer": "Symptoms do appear to influence patient experiences and outcomes in phase I clinical trials, as older adults with more symptoms had more admissions and complications, and symptom burden was linked to pathologic tumor response in rectal cancer patients. However, there was no significant difference in end-of-life characteristics between patients enrolled in phase I trials and those who were not. [1, 2, 4, 5]",
+   "passages": [
+    "BACKGROUND: Oncology literature cites that only 2% to 4% of patients participate in research. Up to 85% of patients are unaware that clinical trials research is being conducted at their treatment facility or that they might be eligible to participate. OBJECTIVES: It was hypothesized that patients' satisfaction with information regarding clinical trials would improve after targeted educational interventions, and accruals to clinical trials would increase in the year following those interventions. METHODS: All new patients referred to the cancer center over a 4-month period were mailed a baseline survey to assess their knowledge of clinical research. Subsequently, educational interventions wer",
+    "BACKGROUND: End-of-life care (EOLC) discussions and treatment-related decisions, including phase 1 trial enrollment, in patients with incurable disease are complex and can influence the quality of EOLC received. The current study was conducted in pediatric oncology patients to determine whether end-of-life characteristics differed between those who were and were not enrolled in a phase 1 trial. METHODS: The authors reviewed the medical records of 380 pediatric oncology patients (aged<22 years at the time of death) who died during a 3.5-year period. Of these, 103 patients with hematologic malignancies were excluded. A total of 277 patients with a diagnosis of a brain tumor or other solid tumo"
+   ],
+   "claim": "Symptom burden was linked to pathologic tumor response in rectal cancer patients.",
+   "label": "contradicted",
+   "entailment": 0.0069,
+   "overlap": 0.89
+  },
+  {
+   "question": "Are there risk factors that increase the rate of staple line leakage in patients undergoing primary sleeve gastrectomy for morbid obesity?",
+   "gold": "yes",
+   "verdict_first": "yes",
+   "status": "abstained",
+   "gold_retrieved": true,
+   "answer": "Risk factors such as male gender, higher BMI, concomitant sleep apnea, conversion to laparotomy, longer operation time, use of both buttresses and oversewing, and intraoperative complications are associated with a higher rate of staple line leakage in patients undergoing primary sleeve gastrectomy for morbid obesity [1]. Additionally, operation time and the year of the procedure significantly impact the staple line leak rate [1].",
+   "passages": [
+    "BACKGROUND: Laparoscopic sleeve gastrectomy (LSG) is currently being performed with increasing frequency worldwide. It offers an excellent weight loss and resolution of comorbidities in the short term with a very low incidence of complications. However, the ever present risk of a staple line leak is still a major concern. METHODS: Since 2005, data from obese patients that undergo bariatric procedures in Germany are prospectively registered in an online database and analyzed at the Institute of Quality Assurance in Surgical Medicine. For the current analysis, all patients that had undergone primary sleeve gastrectomy for morbid obesity within a 7-year period were considered. RESULTS: Using th",
+    "INTRODUCTION: Although its excellent results, laparoscopic sleeve gastrectomy (LSG) presents major complications ranging from 0% to 29%. Among them, the staple line leak presents an incidence varying from 0% to 7%. Many trials debated about different solutions in order to reduce leaks' incidence. No author has investigated the role of gastric decompression in the prevention of this complication. Aim of our work is to evaluate if this procedure can play a role in avoiding the occurrence of staple line leaks after LSG. MATERIALS AND METHODS: Between January 2008 and November 2012, 145 patients were prospectively and randomly included in the study. Seventy patients composed the group A, whose o"
+   ],
+   "claim": "Intraoperative complications are associated with a higher rate of staple line leakage in patients undergoing primary sleeve gastrectomy for morbid obesity [1].",
+   "label": "contradicted",
+   "entailment": 0.0015,
+   "overlap": 0.93
+  },
+  {
+   "question": "Are there risk factors that increase the rate of staple line leakage in patients undergoing primary sleeve gastrectomy for morbid obesity?",
+   "gold": "yes",
+   "verdict_first": "yes",
+   "status": "abstained",
+   "gold_retrieved": true,
+   "answer": "Risk factors such as male gender, higher BMI, concomitant sleep apnea, conversion to laparotomy, longer operation time, use of both buttresses and oversewing, and intraoperative complications are associated with a higher rate of staple line leakage in patients undergoing primary sleeve gastrectomy for morbid obesity [1]. Additionally, operation time and the year of the procedure significantly impact the staple line leak rate [1].",
+   "passages": [
+    "BACKGROUND: Laparoscopic sleeve gastrectomy (LSG) is currently being performed with increasing frequency worldwide. It offers an excellent weight loss and resolution of comorbidities in the short term with a very low incidence of complications. However, the ever present risk of a staple line leak is still a major concern. METHODS: Since 2005, data from obese patients that undergo bariatric procedures in Germany are prospectively registered in an online database and analyzed at the Institute of Quality Assurance in Surgical Medicine. For the current analysis, all patients that had undergone primary sleeve gastrectomy for morbid obesity within a 7-year period were considered. RESULTS: Using th",
+    "INTRODUCTION: Although its excellent results, laparoscopic sleeve gastrectomy (LSG) presents major complications ranging from 0% to 29%. Among them, the staple line leak presents an incidence varying from 0% to 7%. Many trials debated about different solutions in order to reduce leaks' incidence. No author has investigated the role of gastric decompression in the prevention of this complication. Aim of our work is to evaluate if this procedure can play a role in avoiding the occurrence of staple line leaks after LSG. MATERIALS AND METHODS: Between January 2008 and November 2012, 145 patients were prospectively and randomly included in the study. Seventy patients composed the group A, whose o"
+   ],
+   "claim": "Additionally, operation time and the year of the procedure significantly impact the staple line leak rate [1].",
+   "label": "unsupported",
+   "entailment": 0.0011,
+   "overlap": 0.91
+  },
+  {
+   "question": "Evaluation of pediatric VCUG at an academic children's hospital: is the radiographic scout image necessary?",
+   "gold": "no",
+   "verdict_first": "maybe",
+   "status": "verified",
+   "gold_retrieved": true,
+   "answer": "The necessity of a radiographic scout image prior to contrast agent instillation in pediatric VCUG is questioned. The study found no clinically significant or management-changing findings on scout images and no radiopaque urinary tract calculi or concerning incidental findings. The average effective radiation dose from scout images was low across age groups. However, the scout image did not contribute management-changing information.",
+   "passages": [
+    "BACKGROUND: There is heterogeneity in how pediatric voiding cystourethrography (VCUG) is performed. Some institutions, including our own, obtain a radiographic scout image prior to contrast agent instillation. OBJECTIVE: To demonstrate that the radiographic scout image does not augment VCUG interpretation or contribute management-changing information but nonetheless carries a non-negligible effective dose. MATERIALS AND METHODS: We evaluated 181 children who underwent VCUG in 2012, with an age breakdown of less than 1 year (56 children), 1-5 years (66 children), 6-10 years (43 children) and 11-18 years (16 children), with a mean age of 4.0 years. We investigated patient demographics, clinica",
+    "BACKGROUND: Paediatric non-accidental injury is a considerable health problem, and imaging plays a fundamental role in its assessment. Since the introduction of joint guidelines published by the Royal College of Radiologists (RCR) and Royal College of Paediatrics and Child Health (RCPCH) in 2008, there has been a concerted effort to adopt a consensus approach to imaging in this area in the United Kingdom. OBJECTIVE: This study aims to establish current practice amongst European Society of Paediatric Radiology (ESPR) members within their institutions with regards to the use of imaging in suspected non-accidental injury. METHODS: A web-based survey was created and circulated to all active ESPR"
+   ],
+   "claim": "The necessity of a radiographic scout image prior to contrast agent instillation in pediatric VCUG is questioned.",
+   "label": "unsupported",
+   "entailment": 0.009,
+   "overlap": 0.82
+  }
+ ],
+ "flagged_low_overlap": [
+  {
+   "question": "Does open access endoscopy close the door to an adequately informed patient?",
+   "gold": "yes",
+   "verdict_first": "yes",
+   "status": "verified",
+   "gold_retrieved": true,
+   "answer": "Open access endoscopy may not provide patients with adequate information compared to those referred from a gastrointestinal subspecialty clinic, as patients in the open access group reported receiving significantly less information and explanation about the procedure [1]. This could potentially affect their ability to make fully informed decisions about their care.",
+   "passages": [
+    "BACKGROUND: The use of open access endoscopy is increasing. Its effect on the adequacy of patient informed consent, procedure acceptance and the impact on subsequent communication/transfer of procedure results to the patient have not been evaluated. The aim of our study was to compare the extent of preknowledge of procedures and test explanation, patient medical complexity, information transfer and overall patient satisfaction between a patient group referred for outpatient open access endoscopy versus a patient group from a gastrointestinal (GI) subspecialty clinic. METHODS: Information was obtained from all patients presenting for outpatient upper and lower endoscopy by using a 1-page ques",
+    "INTRODUCTION: The level of awareness among the Irish public regarding colorectal cancer (CRC) remains uncertain. This study aimed to characterise CRC knowledge levels among a cohort of Irish patients. METHODS: A survey evaluating CRC knowledge levels was distributed among outpatients at a gastroenterology clinic in a Dublin teaching hospital. RESULTS: In total, 472 surveys were distributed of which 465 (98.5%) were returned. Twenty-nine percent of respondents correctly judged CRC to be the commonest cause of cancer death among the options provided while 26% correctly judged the lifetime risk of CRC; 59% underestimated and 15% overestimated the risk. Most patients (91%) were willing to pay 30"
+   ],
+   "claim": "This could potentially affect their ability to make fully informed decisions about their care.",
+   "label": "unsupported",
+   "entailment": 0.0007,
+   "overlap": 0.2
+  },
+  {
+   "question": "Are sports medicine journals relevant and applicable to practitioners and athletes?",
+   "gold": "no",
+   "verdict_first": "maybe",
+   "status": "verified",
+   "gold_retrieved": true,
+   "answer": "Sports medicine journals often focus on sports science rather than the treatment of injuries and medical conditions, with many studies using healthy sedentary subjects instead of injured athletes [1]. This suggests that while the research is relevant to understanding sports performance and health, its direct applicability to treating injuries may be limited.",
+   "passages": [
+    "OBJECTIVE: To examine the evidence base of sports medicine research and assess how relevant and applicable it is to everyday practice. METHODS: Original research articles, short reports, and case reports published in four major sport and exercise medicine journals were studied and classified according to the main topic of study and type of subjects used. RESULTS: The most common topic was sports science, and very few studies related to the treatment of injuries and medical conditions. The majority of published articles used healthy subjects sampled from the sedentary population, and few studies have been carried out on injured participants.",
+    "BACKGROUND: Most articles in clinical journals are not appropriate for direct application by individual clinicians. OBJECTIVE: To create a second order of clinical peer review for journal articles to determine which articles are most relevant for specific clinical disciplines. METHODS: A 2-stage prospective observational study in which research staff reviewed all issues of over 110 (number has varied slightly as new journals were added or discarded from review but number has always been over 110) clinical journals and selected each article that met critical appraisal criteria from January 2003 through the present. Practicing physicians were recruited from around the world, excluding Northern"
+   ],
+   "claim": "This suggests that while the research is relevant to understanding sports performance and health, its direct applicability to treating injuries may be limited.",
+   "label": "unsupported",
+   "entailment": 0.0012,
+   "overlap": 0.29
+  },
+  {
+   "question": "Gender difference in survival of resected non-small cell lung cancer: histology-related phenomenon?",
+   "gold": "yes",
+   "verdict_first": "yes",
+   "status": "verified",
+   "gold_retrieved": true,
+   "answer": "The study found that women had better overall survival (OS) rates than men for resected non-small cell lung cancer (NSCLC) [1]. However, there was no significant gender difference in survival for non-adenocarcinoma NSCLC [1].",
+   "passages": [
+    "OBJECTIVE: It remains controversial whether there is a gender difference in survival of patients with resected non-small cell lung cancer. METHODS: We retrospectively analyzed 2770 patients (1689 men and 1081 women) with non-small cell lung cancer who underwent pulmonary resection between 1995 and 2005 at the National Cancer Center Hospital, Tokyo. A gender difference in survival was studied in all patients, in those divided according to histology or pathologic stage, and in propensity-matched gender pairs. RESULTS: There were no differences in background, such as preoperative pulmonary function, operation procedures, or operative mortality. The proportions of adenocarcinoma and pathologic s",
+    "BACKGROUND: Breast carcinoma in men is an uncommon disease. The aim of this study is to compare overall survival (OS) and disease-specific survival (DSS) in a group of matched men and women with breast cancer. METHODS: Each man with breast cancer recorded in the database was matched with two women. Matching was done based on age, year of diagnosis, and stage. To compare breast cancer characteristics between men and women, the chi-square test was used for qualitative data and the t-test for quantitative data. Overall survival and DSS were calculated using Kaplan-Meier methods. Cox proportional hazards models have been used to compare survival rates between men and women. RESULTS: The 58 male "
+   ],
+   "claim": "However, there was no significant gender difference in survival for non-adenocarcinoma NSCLC [1].",
+   "label": "contradicted",
+   "entailment": 0.0098,
+   "overlap": 0.78
+  },
+  {
+   "question": "Do symptoms matter when considering patients for phase I clinical trials?",
+   "gold": "yes",
+   "verdict_first": "maybe",
+   "status": "abstained",
+   "gold_retrieved": true,
+   "answer": "Symptoms do appear to influence patient experiences and outcomes in phase I clinical trials, as older adults with more symptoms had more admissions and complications, and symptom burden was linked to pathologic tumor response in rectal cancer patients. However, there was no significant difference in end-of-life characteristics between patients enrolled in phase I trials and those who were not. [1, 2, 4, 5]",
+   "passages": [
+    "BACKGROUND: Oncology literature cites that only 2% to 4% of patients participate in research. Up to 85% of patients are unaware that clinical trials research is being conducted at their treatment facility or that they might be eligible to participate. OBJECTIVES: It was hypothesized that patients' satisfaction with information regarding clinical trials would improve after targeted educational interventions, and accruals to clinical trials would increase in the year following those interventions. METHODS: All new patients referred to the cancer center over a 4-month period were mailed a baseline survey to assess their knowledge of clinical research. Subsequently, educational interventions wer",
+    "BACKGROUND: End-of-life care (EOLC) discussions and treatment-related decisions, including phase 1 trial enrollment, in patients with incurable disease are complex and can influence the quality of EOLC received. The current study was conducted in pediatric oncology patients to determine whether end-of-life characteristics differed between those who were and were not enrolled in a phase 1 trial. METHODS: The authors reviewed the medical records of 380 pediatric oncology patients (aged<22 years at the time of death) who died during a 3.5-year period. Of these, 103 patients with hematologic malignancies were excluded. A total of 277 patients with a diagnosis of a brain tumor or other solid tumo"
+   ],
+   "claim": "Symptoms do appear to influence patient experiences and outcomes in phase I clinical trials, as older adults with more symptoms had more admissions and complications",
+   "label": "unsupported",
+   "entailment": 0.001,
+   "overlap": 0.67
+  },
+  {
+   "question": "Do symptoms matter when considering patients for phase I clinical trials?",
+   "gold": "yes",
+   "verdict_first": "maybe",
+   "status": "abstained",
+   "gold_retrieved": true,
+   "answer": "Symptoms do appear to influence patient experiences and outcomes in phase I clinical trials, as older adults with more symptoms had more admissions and complications, and symptom burden was linked to pathologic tumor response in rectal cancer patients. However, there was no significant difference in end-of-life characteristics between patients enrolled in phase I trials and those who were not. [1, 2, 4, 5]",
+   "passages": [
+    "BACKGROUND: Oncology literature cites that only 2% to 4% of patients participate in research. Up to 85% of patients are unaware that clinical trials research is being conducted at their treatment facility or that they might be eligible to participate. OBJECTIVES: It was hypothesized that patients' satisfaction with information regarding clinical trials would improve after targeted educational interventions, and accruals to clinical trials would increase in the year following those interventions. METHODS: All new patients referred to the cancer center over a 4-month period were mailed a baseline survey to assess their knowledge of clinical research. Subsequently, educational interventions wer",
+    "BACKGROUND: End-of-life care (EOLC) discussions and treatment-related decisions, including phase 1 trial enrollment, in patients with incurable disease are complex and can influence the quality of EOLC received. The current study was conducted in pediatric oncology patients to determine whether end-of-life characteristics differed between those who were and were not enrolled in a phase 1 trial. METHODS: The authors reviewed the medical records of 380 pediatric oncology patients (aged<22 years at the time of death) who died during a 3.5-year period. Of these, 103 patients with hematologic malignancies were excluded. A total of 277 patients with a diagnosis of a brain tumor or other solid tumo"
+   ],
+   "claim": "However, there was no significant difference in end-of-life characteristics between patients enrolled in phase I trials and those who were not. [1, 2, 4, 5]",
+   "label": "unsupported",
+   "entailment": 0.0034,
+   "overlap": 0.71
+  }
+ ],
+ "regen_unchanged": [
+  {
+   "question": "Are there risk factors that increase the rate of staple line leakage in patients undergoing primary sleeve gastrectomy for morbid obesity?",
+   "gold": "yes",
+   "verdict_first": "yes",
+   "status": "abstained",
+   "gold_retrieved": true,
+   "answer": "Risk factors such as male gender, higher BMI, concomitant sleep apnea, conversion to laparotomy, longer operation time, use of both buttresses and oversewing, and intraoperative complications are associated with a higher rate of staple line leakage in patients undergoing primary sleeve gastrectomy for morbid obesity [1]. Additionally, operation time and the year of the procedure significantly impact the staple line leak rate [1].",
+   "passages": [
+    "BACKGROUND: Laparoscopic sleeve gastrectomy (LSG) is currently being performed with increasing frequency worldwide. It offers an excellent weight loss and resolution of comorbidities in the short term with a very low incidence of complications. However, the ever present risk of a staple line leak is still a major concern. METHODS: Since 2005, data from obese patients that undergo bariatric procedures in Germany are prospectively registered in an online database and analyzed at the Institute of Quality Assurance in Surgical Medicine. For the current analysis, all patients that had undergone primary sleeve gastrectomy for morbid obesity within a 7-year period were considered. RESULTS: Using th",
+    "INTRODUCTION: Although its excellent results, laparoscopic sleeve gastrectomy (LSG) presents major complications ranging from 0% to 29%. Among them, the staple line leak presents an incidence varying from 0% to 7%. Many trials debated about different solutions in order to reduce leaks' incidence. No author has investigated the role of gastric decompression in the prevention of this complication. Aim of our work is to evaluate if this procedure can play a role in avoiding the occurrence of staple line leaks after LSG. MATERIALS AND METHODS: Between January 2008 and November 2012, 145 patients were prospectively and randomly included in the study. Seventy patients composed the group A, whose o"
+   ],
+   "flagged_kept": [
+    "Additionally, operation time and the year of the procedure significantly impact the staple line leak rate [1]."
+   ]
+  },
+  {
+   "question": "Assessment of carotid artery stenosis before coronary artery bypass surgery. Is it always necessary?",
+   "gold": "no",
+   "verdict_first": "maybe",
+   "status": "abstained",
+   "gold_retrieved": true,
+   "answer": "Assessment of carotid artery stenosis before coronary artery bypass surgery is not always necessary. Evidence shows that selective carotid screening may not be as effective as non-selective screening in detecting significant carotid disease, with higher prevalence in high-risk groups [1]. Additionally, carotid surgery can be performed without angiography with consistent findings and no early deaths [2].",
+   "passages": [
+    "BACKGROUND: Extracranial internal carotid artery stenosis is a risk factor for perioperative stroke in patients undergoing coronary artery bypass surgery (CAB). Although selective and non-selective methods of preoperative carotid screening have been advocated, it remains unclear if this screening is clinically relevant.AIM: To test whether selective carotid screening is as effective as non-selective screening in detecting significant carotid disease. METHODS: The case records of patients consecutively undergoing CAB were reviewed. Patients were stratified retrospectively into high- or low-risk groups according to risk factors for significant carotid stenosis and perioperative stroke: periphe",
+    "BACKGROUND: To evaluate the possibility to perform carotid surgery without angiography. METHODS: From January 1994 to June 1998, 514 patients with carotid obstructive disease were operated upon, 225 of them (43.8%) without previous angiography; 55 out of 68 (80.8%) during the last six months. Eighty-one (36.0%) had lateralizing symptoms, 50 aspecific ones (22.2%) and 94 were asymptomatic (41.8%). All patients were investigated by color-coded duplex sonography (CDS) of the arteries at the neck and by transcranial Doppler (TCD) and computed tomography (CT). One hundred eighty-eight patients were operated upon under local anaesthesia and 37 under general anesthesia; 204 had a carotid endartereo"
+   ],
+   "flagged_kept": [
+    "Additionally, carotid surgery can be performed without angiography with consistent findings and no early deaths [2]."
+   ]
+  },
+  {
+   "question": "Is pelvic pain associated with defecatory symptoms in women with pelvic organ prolapse?",
+   "gold": "yes",
+   "verdict_first": "yes",
+   "status": "regenerated",
+   "gold_retrieved": true,
+   "answer": "Pelvic pain in women with pelvic organ prolapse is significantly associated with defecatory symptoms such as straining with bowel movement, incomplete emptying, pain with bowel movement, and splinting with bowel movement [1]. Women with advanced pelvic organ prolapse also experience a decrease in quality of life and worsening body image, which correlates with lower quality of life on both physical and mental scales [4].",
+   "passages": [
+    "OBJECTIVE: To investigate the significance of pelvic pain and its association with defecatory symptoms in women with pelvic organ prolapse (POP). STUDY DESIGN: This is a cross sectional study of 248 women with stage II POP or greater. Women were stratified into \"pain\" and \"no-pain\" groups based on their response to a question on the Pelvic Floor Distress Inventory short form. Associations between patient demographics, exam findings and responses to validated questionnaires were evaluated. RESULTS: In women with POP, defecatory symptoms are significantly more common in women with pelvic pain including straining with bowel movement (OR 2.4, 95% CI 1.3, 4.6), sense of incomplete emptying (OR 4.",
+    "OBJECTIVE: Women who seek treatment for pelvic organ prolapse strive for an improvement in quality of life. Body image has been shown to be an important component of differences in quality of life. To date, there are no data on body image in patients with advanced pelvic organ prolapse. Our objective was to compare body image and quality of life in women with advanced pelvic organ prolapse with normal controls. METHODS: We used a case-control study design. Cases were defined as subjects who presented to a tertiary urogynecology clinic with advanced pelvic organ prolapse (stage 3 or 4). Controls were defined as subjects who presented to a tertiary care gynecology or women's health clinic for "
+   ],
+   "flagged_kept": [
+    "Pelvic pain in women with pelvic organ prolapse is significantly associated with defecatory symptoms such as straining with bowel movement, incomplete emptying, pain with bowel movement, and splinting with bowel movement [1]."
+   ]
+  },
+  {
+   "question": "Can myometrial electrical activity identify patients in preterm labor?",
+   "gold": "yes",
+   "verdict_first": "yes",
+   "status": "abstained",
+   "gold_retrieved": true,
+   "answer": "Myometrial electrical activity, as measured by an index score derived from uterine myography, can differentiate between false and true preterm labor, showing a higher index and mean RMS in patients delivering within 14 days [1]. Combining this index with cervical length or fetal fibronectin improves predictability.",
+   "passages": [
+    "OBJECTIVE: The objective of the study was to determine whether myometrial electrical activity can differentiate false from true preterm labor. STUDY DESIGN: Electrical uterine myography (EUM) was measured prospectively on 87 women, gestational age less than 35 weeks. The period between contractions, power of contraction peaks and movement of center of electrical activity (RMS), was used to develop an index score (1-5) for prediction of preterm delivery (PTD) within 14 days of the test. The score was compared with fetal fibronectin (fFN) and cervical length (CL). RESULTS: Patients delivering within 14 days from testing showed a higher index and mean RMS (P = .000). No patients with EUM index ",
+    "OBJECTIVE: To evaluate fetal biophysical testing as a predictor of preterm delivery after preterm labor or preterm rupture of the membranes (PROM). METHODS: We studied 50 women with suspected preterm labor and intact membranes and 25 women with PROM but not in labor between 28 and 36 weeks' gestation. Before treatment, each subject had cervical Bishop scoring and 1-hour ultrasound observation of fetal heart rate, breathing, body movements, and flexion-extensions. Data were compared with t tests, chi 2 tests, or receiver operating curves. RESULTS: The mean gestational age at entry was similar in both groups. Twenty (80%) PROM and ten (18%) preterm labor patients delivered within 72 hours of a"
+   ],
+   "flagged_kept": [
+    "Myometrial electrical activity, as measured by an index score derived from uterine myography, can differentiate between false and true preterm labor, showing a higher index and mean RMS in patients delivering within 14 days [1]."
+   ]
+  },
+  {
+   "question": "Does immediate breast reconstruction compromise the delivery of adjuvant chemotherapy?",
+   "gold": "no",
+   "verdict_first": "maybe",
+   "status": "regenerated",
+   "gold_retrieved": true,
+   "answer": "Immediate breast reconstruction (IBR) does not significantly affect the timing of adjuvant chemotherapy delivery [1]. However, there is a higher prevalence of fat necrosis in patients who received adjuvant chemotherapy [2].",
+   "passages": [
+    "BACKGROUND: Immediate breast reconstruction (IBR) provides psychological benefit to many early breast cancer patients however concerns persist regarding its potential impact on chemotherapy delivery. We investigated the association between IBR, complications and adjuvant chemotherapy delivery. METHOD: Retrospective analysis of patients in an academic breast service, who underwent mastectomy, with or without reconstruction, and received adjuvant chemotherapy. RESULTS: Comparisons were made between 107 patients who received IBR and 113 who received mastectomy alone. Those receiving IBR were on average younger, with lower body mass index (BMI) and better prognoses. Overall complication rates we",
+    "BACKGROUND: Fat necrosis is one of the most common complications following free flap breast reconstruction. Although a minor complication, fat necrosis can compromise esthetic results and confuse with cancer recurrence. Perfusion-related factors and post-operative radiotherapy are the known risks. However, the influence of adjuvant chemotherapy on fat necrosis prevalence remains unknown. METHODS: Our initial experience of 88 consecutive breast reconstructions with free abdominal flaps was reviewed. The prevalence of fat necrosis was recorded and the risk factors were analyzed using univariate and multivariate logistic regression models. RESULTS: The overall prevalence of fat necrosis was 36."
+   ],
+   "flagged_kept": [
+    "Immediate breast reconstruction (IBR) does not significantly affect the timing of adjuvant chemotherapy delivery [1]."
+   ]
+  }
+ ],
+ "abstained_but_first_verdict_right": [
+  {
+   "question": "Rectal cancer threatening or affecting the prostatic plane: is partial prostatectomy oncologically adequate?",
+   "gold": "maybe",
+   "verdict_first": "maybe",
+   "status": "abstained",
+   "gold_retrieved": true,
+   "answer": "Partial prostatectomy after preoperative chemoradiotherapy for rectal cancer threatening or affecting the prostatic plane results in a free anterior circumferential resection margin (CRM) in all cases, but it also causes intra-operative urethral damage in 36.4% of patients, leading to a urinary fistula in 18.2% of cases [1].",
+   "passages": [
+    "METHOD: A multicentre, retrospective study was conducted of patients with rectal cancer threatening or affecting the prostatic plane, but not the bladder, judged by magnetic resonance imaging (MRI). The use of preoperative chemoradiotherapy and the type of urologic resection were correlated with the status of the pathological circumferential resection margin (CRM) and local recurrence. RESULTS: A consecutive series of 126 men with rectal cancer threatening (44) or affecting (82) the prostatic plane on preoperative staging and operated with local curative intent between 1998 and 2010 was analysed. In patients who did not have chemoradiotherapy but had a preoperative threatened anterior margin",
+    "OBJECTIVE: To investigate a putative increased risk of rectal cancer subsequent to prostatic radiotherapy. METHODS: In an analysis of the Surveillance, Epidemiology, and End Results registry, we compared men who had radiotherapy for prostatic carcinoma with those treated surgically and those treated with neither modality. Kaplan-Meier analyses for the time to failure from rectal cancer were performed between age-matched subgroups of the three cohorts. Cox proportional hazards analyses were performed to ascertain what influences might affect the incidence of subsequent rectal cancer. RESULTS: In all, 33,831 men were irradiated, 167,607 were treated surgically, and 36,335 received neither moda"
+   ]
+  },
+  {
+   "question": "Are there risk factors that increase the rate of staple line leakage in patients undergoing primary sleeve gastrectomy for morbid obesity?",
+   "gold": "yes",
+   "verdict_first": "yes",
+   "status": "abstained",
+   "gold_retrieved": true,
+   "answer": "Risk factors such as male gender, higher BMI, concomitant sleep apnea, conversion to laparotomy, longer operation time, use of both buttresses and oversewing, and intraoperative complications are associated with a higher rate of staple line leakage in patients undergoing primary sleeve gastrectomy for morbid obesity [1]. Additionally, operation time and the year of the procedure significantly impact the staple line leak rate [1].",
+   "passages": [
+    "BACKGROUND: Laparoscopic sleeve gastrectomy (LSG) is currently being performed with increasing frequency worldwide. It offers an excellent weight loss and resolution of comorbidities in the short term with a very low incidence of complications. However, the ever present risk of a staple line leak is still a major concern. METHODS: Since 2005, data from obese patients that undergo bariatric procedures in Germany are prospectively registered in an online database and analyzed at the Institute of Quality Assurance in Surgical Medicine. For the current analysis, all patients that had undergone primary sleeve gastrectomy for morbid obesity within a 7-year period were considered. RESULTS: Using th",
+    "INTRODUCTION: Although its excellent results, laparoscopic sleeve gastrectomy (LSG) presents major complications ranging from 0% to 29%. Among them, the staple line leak presents an incidence varying from 0% to 7%. Many trials debated about different solutions in order to reduce leaks' incidence. No author has investigated the role of gastric decompression in the prevention of this complication. Aim of our work is to evaluate if this procedure can play a role in avoiding the occurrence of staple line leaks after LSG. MATERIALS AND METHODS: Between January 2008 and November 2012, 145 patients were prospectively and randomly included in the study. Seventy patients composed the group A, whose o"
+   ]
+  },
+  {
+   "question": "Can myometrial electrical activity identify patients in preterm labor?",
+   "gold": "yes",
+   "verdict_first": "yes",
+   "status": "abstained",
+   "gold_retrieved": true,
+   "answer": "Myometrial electrical activity, as measured by an index score derived from uterine myography, can differentiate between false and true preterm labor, showing a higher index and mean RMS in patients delivering within 14 days [1]. Combining this index with cervical length or fetal fibronectin improves predictability.",
+   "passages": [
+    "OBJECTIVE: The objective of the study was to determine whether myometrial electrical activity can differentiate false from true preterm labor. STUDY DESIGN: Electrical uterine myography (EUM) was measured prospectively on 87 women, gestational age less than 35 weeks. The period between contractions, power of contraction peaks and movement of center of electrical activity (RMS), was used to develop an index score (1-5) for prediction of preterm delivery (PTD) within 14 days of the test. The score was compared with fetal fibronectin (fFN) and cervical length (CL). RESULTS: Patients delivering within 14 days from testing showed a higher index and mean RMS (P = .000). No patients with EUM index ",
+    "OBJECTIVE: To evaluate fetal biophysical testing as a predictor of preterm delivery after preterm labor or preterm rupture of the membranes (PROM). METHODS: We studied 50 women with suspected preterm labor and intact membranes and 25 women with PROM but not in labor between 28 and 36 weeks' gestation. Before treatment, each subject had cervical Bishop scoring and 1-hour ultrasound observation of fetal heart rate, breathing, body movements, and flexion-extensions. Data were compared with t tests, chi 2 tests, or receiver operating curves. RESULTS: The mean gestational age at entry was similar in both groups. Twenty (80%) PROM and ten (18%) preterm labor patients delivered within 72 hours of a"
+   ]
+  },
+  {
+   "question": "Has the mammography quality standards act affected the mammography quality in North Carolina?",
+   "gold": "yes",
+   "verdict_first": "yes",
+   "status": "abstained",
+   "gold_retrieved": true,
+   "answer": "The Mammography Quality Standards Act (MQSA) of 1992 has positively impacted mammography quality in North Carolina, as evidenced by increased compliance with quality standards in mammography facilities inspected before and after its implementation [1].",
+   "passages": [
+    "OBJECTIVE: The United States Food and Drug Administration implemented federal regulations governing mammography under the Mammography Quality Standards Act (MQSA) of 1992. During 1995, its first year in implementation, we examined the impact of the MQSA on the quality of mammography in North Carolina. MATERIALS AND METHODS: All mammography facilities were inspected during 1993-1994, and again in 1995. Both inspections evaluated mean glandular radiation dose, phantom image evaluation, darkroom fog, and developer temperature. Two mammography health specialists employed by the North Carolina Division of Radiation Protection performed all inspections and collected and codified data. RESULTS: The",
+    "BACKGROUND: Community Care of North Carolina (CCNC) initiated an innovative medical home program in the 1990 s to improve primary care in Medicaid-insured populations. CCNC has been successful in improving asthma, diabetes, and cardiovascular outcomes but has not been evaluated in the context of cancer care. We explored whether CCNC enrollment was associated with guideline-concordant follow-up care among breast cancer survivors. METHODS: Using state cancer registry records matched to Medicaid claims, we identified women 18 to 64 years old who were diagnosed with stage 0, I, II, or unstaged breast cancer from 2003 to 2007 and tracked their monthly CCNC enrollment. Using published American Soc"
+   ]
+  },
+  {
+   "question": "Does treatment duration affect outcome after radiotherapy for prostate cancer?",
+   "gold": "yes",
+   "verdict_first": "yes",
+   "status": "abstained",
+   "gold_retrieved": true,
+   "answer": "The duration of radiotherapy (RT) treatment is associated with outcomes in prostate cancer, as shorter treatment times (NTDR < 33%) correlate with better 10-year freedom from biochemical failure (FFBF) rates compared to longer treatment times (NTDR >= 33%) [1]. However, this relationship was not significant in intermediate-risk groups.",
+   "passages": [
+    "PURPOSE: The protraction of external beam radiotherapy (RT) time is detrimental in several disease sites. In prostate cancer, the overall treatment time can be considerable, as can the potential for treatment breaks. We evaluated the effect of elapsed treatment time on outcome after RT for prostate cancer. METHODS AND MATERIALS: Between April 1989 and November 2004, 1,796 men with prostate cancer were treated with RT alone. The nontreatment day ratio (NTDR) was defined as the number of nontreatment days divided by the total elapsed days of RT. This ratio was used to account for the relationship between treatment duration and total RT dose. Men were stratified into low risk (n = 789), interme",
+    "PURPOSE: We examined whether short course androgen deprivation therapy as an adjunct to radiotherapy would impact health related quality of life outcomes in patients with localized prostate cancer treated definitively with external beam radiation therapy or permanent brachytherapy. MATERIALS AND METHODS: From 1999 to 2003 patients were enrolled in a prospective study at our institution and completed validated health related quality of life surveys at defined pretreatment and posttreatment intervals. A total of 81 men received radiotherapy alone and 67 received radiotherapy plus androgen deprivation therapy. Median androgen deprivation therapy duration was 4 months. Univariate and multivariat"
+   ]
+  }
+ ]
+}

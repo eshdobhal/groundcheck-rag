@@ -1,0 +1,58 @@
+{
+  "hypothesis_format": "template",
+  "tau_entail": 0.17,
+  "tau_contra": 0.98,
+  "dev_f1_by_format": {
+    "answer": 0.6101,
+    "question+answer": 0.6682,
+    "template": 0.6972
+  },
+  "halueval_test": {
+    "n": 18000,
+    "precision": 0.6412,
+    "recall": 0.7029,
+    "f1": 0.6706,
+    "confusion": {
+      "tp": 6326,
+      "fp": 3540,
+      "fn": 2674,
+      "tn": 5460
+    }
+  },
+  "ragtruth_qa_test": {
+    "halueval_thresholds": {
+      "tau_entail": 0.17,
+      "n": 900,
+      "flagged_share": 0.686,
+      "precision": 0.2431,
+      "recall": 0.9375,
+      "f1": 0.3861,
+      "confusion": {
+        "tp": 150,
+        "fp": 467,
+        "fn": 10,
+        "tn": 273
+      }
+    },
+    "ragtruth_thresholds": {
+      "tau_entail": 0.05,
+      "tau_contra": 0.9,
+      "n": 900,
+      "flagged_share": 0.646,
+      "precision": 0.2547,
+      "recall": 0.925,
+      "f1": 0.3995,
+      "confusion": {
+        "tp": 148,
+        "fp": 433,
+        "fn": 12,
+        "tn": 307
+      }
+    }
+  },
+  "ragtruth_tuned_thresholds": {
+    "tau_entail": 0.05,
+    "tau_contra": 0.9
+  },
+  "fp16_vs_fp32_max_entail_diff": 0.0053
+}

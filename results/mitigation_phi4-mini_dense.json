@@ -1,0 +1,1734 @@
+{
+ "summary": {
+  "model": "phi4-mini",
+  "retriever": "dense",
+  "n": 50,
+  "status": {
+   "verified": 27,
+   "regenerated": 4,
+   "abstained": 19
+  },
+  "answers_with_flagged_claims": {
+   "before": 36,
+   "after_served": 17,
+   "served": 31
+  },
+  "claim_unsupported_rate": {
+   "before": 0.534,
+   "after_served": 0.27
+  },
+  "verdict_accuracy": {
+   "before_all": 0.38,
+   "after_served_only": 0.419
+  },
+  "extra_generation_s_per_q": 2.02
+ },
+ "runs": [
+  {
+   "question": "Are complex coronary lesions more frequent in patients with diabetes mellitus?",
+   "gold": "yes",
+   "status": "verified",
+   "attempts": [
+    {
+     "answer": "Patients with diabetes mellitus have a significantly higher prevalence of complex coronary lesions such as bifurcation and ostial lesions compared to nondiabetics [1]. The presence of diabetes and older age were independent predictors for these lesions [1].",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "Patients with diabetes mellitus have a significantly higher prevalence of complex coronary lesions such as bifurcation and ostial lesions compared to nondiabetics [1].",
+       "label": "supported",
+       "entailment": 0.9971,
+       "contradiction": 0.9842
+      },
+      {
+       "claim": "The presence of diabetes and older age were independent predictors for these lesions [1].",
+       "label": "supported",
+       "entailment": 0.997,
+       "contradiction": 0.9976
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Are physicians aware of the side effects of angiotensin-converting enzyme inhibitors?",
+   "gold": "no",
+   "status": "verified",
+   "attempts": [
+    {
+     "answer": "Physicians have varying levels of awareness regarding the side effects of angiotensin-converting enzyme inhibitors (ACE-I), with general practitioners (GPs) showing a higher percentage of correct answers compared to cardiologists and allergists [1]. The study found that the knowledge of the time of onset of cough and the action to take was significantly lower among physicians [1].",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "Physicians have varying levels of awareness regarding the side effects of angiotensin-converting enzyme inhibitors (ACE-I), with general practitioners (GPs) showing a higher percentage of correct answers compared to cardiologists and allergists [1].",
+       "label": "supported",
+       "entailment": 0.6671,
+       "contradiction": 0.9988
+      },
+      {
+       "claim": "The study found that the knowledge of the time of onset of cough and the action to take was significantly lower among physicians [1].",
+       "label": "supported",
+       "entailment": 0.9947,
+       "contradiction": 0.018
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Amblyopia: is visual loss permanent?",
+   "gold": "no",
+   "status": "verified",
+   "attempts": [
+    {
+     "answer": "Amblyopia can result in improved visual acuity, as evidenced by cases where amblyopic eyes showed significant improvement in distance and near acuity over time [1]. However, the evidence provided does not directly address whether the visual loss in amblyopia is permanent or if it can be fully corrected.",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "Amblyopia can result in improved visual acuity, as evidenced by cases where amblyopic eyes showed significant improvement in distance and near acuity over time [1].",
+       "label": "supported",
+       "entailment": 0.9942,
+       "contradiction": 0.0107
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Parasacral sciatic nerve block: does the elicited motor response predict the success rate?",
+   "gold": "maybe",
+   "status": "regenerated",
+   "attempts": [
+    {
+     "answer": "The elicited motor response in a parasacral sciatic nerve block does predict the success rate, with a higher success rate observed for the tibial motor response compared to the peroneal motor response [1].",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "The elicited motor response in a parasacral sciatic nerve block does predict the success rate, with a higher success rate observed for the tibial motor response compared to the peroneal motor response [1].",
+       "label": "unsupported",
+       "entailment": 0.0072,
+       "contradiction": 0.974
+      }
+     ]
+    },
+    {
+     "answer": "The elicited motor response in a parasacral sciatic nerve block does predict the success rate, with a higher success rate observed for the tibial motor response compared to the peroneal motor response [1]. The study found that the success rate of complete block was significantly higher in the tibial compared to the peroneal group [1].",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "The elicited motor response in a parasacral sciatic nerve block does predict the success rate, with a higher success rate observed for the tibial motor response compared to the peroneal motor response [1].",
+       "label": "unsupported",
+       "entailment": 0.0072,
+       "contradiction": 0.974
+      },
+      {
+       "claim": "The study found that the success rate of complete block was significantly higher in the tibial compared to the peroneal group [1].",
+       "label": "supported",
+       "entailment": 0.9981,
+       "contradiction": 0.9913
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Does responsibility affect the public's valuation of health care interventions?",
+   "gold": "maybe",
+   "status": "verified",
+   "attempts": [
+    {
+     "answer": "The public places a higher value on health care interventions that are seen as caused by the health care system compared to those caused by individuals or nature. This is evident from the study where participants valued preventing hospital-acquired infections more highly than genetic disorders [1].",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "The public places a higher value on health care interventions that are seen as caused by the health care system compared to those caused by individuals or nature.",
+       "label": "supported",
+       "entailment": 0.8792,
+       "contradiction": 0.5854
+      },
+      {
+       "claim": "This is evident from the study where participants valued preventing hospital-acquired infections more highly than genetic disorders [1].",
+       "label": "unsupported",
+       "entailment": 0.0036,
+       "contradiction": 0.1451
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Is zero central line-associated bloodstream infection rate sustainable?",
+   "gold": "yes",
+   "status": "abstained",
+   "attempts": [
+    {
+     "answer": "The study found that the NICU at Tufts Medical Center maintained a zero CLABSI rate for over 600 days after a brief increase, indicating sustainability of the rate reduction [1]. However, the evidence provided does not directly address the sustainability of a zero CLABSI rate beyond one year, so the answer is",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "The study found that the NICU at Tufts Medical Center maintained a zero CLABSI rate for over 600 days after a brief increase, indicating sustainability of the rate reduction [1].",
+       "label": "contradicted",
+       "entailment": 0.002,
+       "contradiction": 0.9981
+      }
+     ]
+    },
+    {
+     "answer": "The study at Tufts Medical Center achieved a zero CLABSI rate for over 600 days after a brief increase, demonstrating the sustainability of the rate reduction [1]. This indicates that the zero CLABSI rate was not only achieved but also maintained over an extended period following the implementation of new practice policies and procedures [1].",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "The study at Tufts Medical Center achieved a zero CLABSI rate for over 600 days after a brief increase, demonstrating the sustainability of the rate reduction [1].",
+       "label": "contradicted",
+       "entailment": 0.0076,
+       "contradiction": 0.9986
+      },
+      {
+       "claim": "This indicates that the zero CLABSI rate was not only achieved but also maintained over an extended period following the implementation of new practice policies and procedures [1].",
+       "label": "contradicted",
+       "entailment": 0.0064,
+       "contradiction": 0.9984
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Are there mental health differences between francophone and non-francophone populations in manitoba?",
+   "gold": "maybe",
+   "status": "verified",
+   "attempts": [
+    {
+     "answer": "The study compared mental health indicators between Francophones and non-Francophones in Manitoba and found that Francophones had lower rates of diagnosed substance use disorder and suicide attempts but no differences in diagnosed mood disorders, anxiety disorders, dementia, or any mental disorders after adjusting for age, sex, and geographic area [1]. Francophones were also less likely to report excellent, very good, or good mental health compared to non-Francophones [1].",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "The study compared mental health indicators between Francophones and non-Francophones in Manitoba and found that Francophones had lower rates of diagnosed substance use disorder and suicide attempts but no differences in diagnosed mood disorders, anxiety disorders, dementia, or any mental disorders after adjusting for age, sex, and geographic area [1].",
+       "label": "supported",
+       "entailment": 0.9971,
+       "contradiction": 0.9984
+      },
+      {
+       "claim": "Francophones were also less likely to report excellent, very good, or good mental health compared to non-Francophones [1].",
+       "label": "unsupported",
+       "entailment": 0.0009,
+       "contradiction": 0.0152
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Is perforation of the appendix a risk factor for tubal infertility and ectopic pregnancy?",
+   "gold": "maybe",
+   "status": "verified",
+   "attempts": [
+    {
+     "answer": "Perforation of the appendix is suggested to be a risk factor for tubal infertility and ectopic pregnancy, with studies indicating increased risks ranging from 1.6 to 4.8 for ectopic pregnancy and tubal infertility, respectively [1]. However, the validity of these studies is weakened by recall bias and poor adjustment for confounding variables [1].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "Perforation of the appendix is suggested to be a risk factor for tubal infertility and ectopic pregnancy, with studies indicating increased risks ranging from 1.6 to 4.8 for ectopic pregnancy and tubal infertility, respectively [1].",
+       "label": "supported",
+       "entailment": 0.9972,
+       "contradiction": 0.9968
+      },
+      {
+       "claim": "However, the validity of these studies is weakened by recall bias and poor adjustment for confounding variables [1].",
+       "label": "supported",
+       "entailment": 0.9961,
+       "contradiction": 0.0011
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Does case-mix based reimbursement stimulate the development of process-oriented care delivery?",
+   "gold": "yes",
+   "status": "verified",
+   "attempts": [
+    {
+     "answer": "Case-mix based reimbursement encourages hospitals to establish care programmes using process-oriented performance measures, but it has not yet led to a shift from focusing on independent care activities to interconnected care activities [1].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "Case-mix based reimbursement encourages hospitals to establish care programmes using process-oriented performance measures, but it has not yet led to a shift from focusing on independent care activities to interconnected care activities [1].",
+       "label": "supported",
+       "entailment": 0.9971,
+       "contradiction": 0.1952
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Cycloplegic autorefraction in young adults: is it mandatory?",
+   "gold": "maybe",
+   "status": "abstained",
+   "attempts": [
+    {
+     "answer": "Cycloplegic autorefraction in young adults is not necessarily mandatory as the study found a mean difference in spherical equivalent (SE) between non-cycloplegic and cycloplegic measurements, with greater differences observed in hypermetropes than myopes [1]. However, the necessity of cycloplegic refraction may depend on the specific refractive error category, as moderate hypermetropes showed significantly greater refractive error than mild or severe hypermetropes [1].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "Cycloplegic autorefraction in young adults is not necessarily mandatory as the study found a mean difference in spherical equivalent (SE) between non-cycloplegic and cycloplegic measurements, with greater differences observed in hypermetropes than myopes [1].",
+       "label": "contradicted",
+       "entailment": 0.0752,
+       "contradiction": 0.9992
+      },
+      {
+       "claim": "However, the necessity of cycloplegic refraction may depend on the specific refractive error category, as moderate hypermetropes showed significantly greater refractive error than mild or severe hypermetropes [1].",
+       "label": "unsupported",
+       "entailment": 0.0009,
+       "contradiction": 0.22
+      }
+     ]
+    },
+    {
+     "answer": "The study aimed to compare non-cycloplegic and cycloplegic spherical equivalent (SE) refractive error in young adults, finding a mean difference in SE between the two measurements [1]. The necessity of cycloplegic refraction may depend on the specific refractive error category, as moderate hypermetropes showed significantly greater refractive error than mild or severe hypermetropes [1].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "The study aimed to compare non-cycloplegic and cycloplegic spherical equivalent (SE) refractive error in young adults, finding a mean difference in SE between the two measurements [1].",
+       "label": "contradicted",
+       "entailment": 0.0243,
+       "contradiction": 0.9998
+      },
+      {
+       "claim": "The necessity of cycloplegic refraction may depend on the specific refractive error category, as moderate hypermetropes showed significantly greater refractive error than mild or severe hypermetropes [1].",
+       "label": "contradicted",
+       "entailment": 0.0029,
+       "contradiction": 0.9969
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Does normothermic normokalemic simultaneous antegrade/retrograde perfusion improve myocardial oxygenation and energy metabolism for hypertrophied hearts?",
+   "gold": "no",
+   "status": "verified",
+   "attempts": [
+    {
+     "answer": "Normothermic normokalemic simultaneous antegrade/retrograde perfusion (NNSP) may improve myocardial perfusion in hypertrophied hearts compared to normothermic normokalemic antegrade perfusion (NNAP), but its effects on myocardial oxygenation and energy metabolism are not fully understood. NNSP maintained myocardial oxygenation and energy levels at 100% LAD flow but showed a significant decrease in myocardial oxygenation and phosphocreatine at reduced LAD flow compared to NNAP [1].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "Normothermic normokalemic simultaneous antegrade/retrograde perfusion (NNSP) may improve myocardial perfusion in hypertrophied hearts compared to normothermic normokalemic antegrade perfusion (NNAP), but its effects on myocardial oxygenation and energy metabolism are not fully understood.",
+       "label": "supported",
+       "entailment": 0.9959,
+       "contradiction": 0.001
+      },
+      {
+       "claim": "NNSP maintained myocardial oxygenation and energy levels at 100% LAD flow but showed a significant decrease in myocardial oxygenation and phosphocreatine at reduced LAD flow compared to NNAP [1].",
+       "label": "supported",
+       "entailment": 0.997,
+       "contradiction": 0.9957
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Prognostic factors for cervical spondylotic amyotrophy: are signs of spinal cord involvement associated with the neurological prognosis?",
+   "gold": "yes",
+   "status": "verified",
+   "attempts": [
+    {
+     "answer": "The presence of T2 high signal intensity areas (T2 HIA) in the spinal cord and the pyramidal tract sign are associated with poorer recovery of muscle strength in patients with cervical spondylotic amyotrophy (CSA) [1]. Additionally, the pyramidal tract sign is significantly associated with poor recovery at the final follow-up after surgery [1].",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "The presence of T2 high signal intensity areas (T2 HIA) in the spinal cord and the pyramidal tract sign are associated with poorer recovery of muscle strength in patients with cervical spondylotic amyotrophy (CSA) [1].",
+       "label": "contradicted",
+       "entailment": 0.0067,
+       "contradiction": 0.9993
+      },
+      {
+       "claim": "Additionally, the pyramidal tract sign is significantly associated with poor recovery at the final follow-up after surgery [1].",
+       "label": "supported",
+       "entailment": 0.998,
+       "contradiction": 0.1543
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Does exercise during pregnancy prevent postnatal depression?",
+   "gold": "no",
+   "status": "verified",
+   "attempts": [
+    {
+     "answer": "The randomized controlled trial found no significant difference in postnatal depression scores between women who exercised during pregnancy and those who did not [1]. However, women who exercised more frequently during pregnancy were less likely to report pelvic girdle pain [2].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "The randomized controlled trial found no significant difference in postnatal depression scores between women who exercised during pregnancy and those who did not [1].",
+       "label": "contradicted",
+       "entailment": 0.0007,
+       "contradiction": 0.9981
+      },
+      {
+       "claim": "However, women who exercised more frequently during pregnancy were less likely to report pelvic girdle pain [2].",
+       "label": "supported",
+       "entailment": 0.3784,
+       "contradiction": 0.9983
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Risk stratification in emergency surgical patients: is the APACHE II score a reliable marker of physiological impairment?",
+   "gold": "yes",
+   "status": "abstained",
+   "attempts": [
+    {
+     "answer": "The APACHE II score shows significant changes after ICU admission, indicating it may not be independent of treatment effects [1]. However, its predictive accuracy for mortality varies depending on the timing of the score and the presence of organ failure [2, 3]. Increased sampling rates of haemodynamic and laboratory data improve the APACHE II score's predictive power for hospital death [5].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "The APACHE II score shows significant changes after ICU admission, indicating it may not be independent of treatment effects [1].",
+       "label": "unsupported",
+       "entailment": 0.0007,
+       "contradiction": 0.0025
+      },
+      {
+       "claim": "However, its predictive accuracy for mortality varies depending on the timing of the score and the presence of organ failure [2, 3].",
+       "label": "unsupported",
+       "entailment": 0.001,
+       "contradiction": 0.0042
+      },
+      {
+       "claim": "Increased sampling rates of haemodynamic and laboratory data improve the APACHE II score's predictive power for hospital death [5].",
+       "label": "unsupported",
+       "entailment": 0.0048,
+       "contradiction": 0.4421
+      }
+     ]
+    },
+    {
+     "answer": "The APACHE II score significantly increases after ICU admission, suggesting it may not be independent of treatment effects [1]. The score's predictive accuracy for mortality varies depending on the timing of the score and the presence of organ failure [2, 3]. Increased sampling rates of haemodynamic and laboratory data improve the APACHE II score's predictive power for hospital death [5].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "The APACHE II score significantly increases after ICU admission, suggesting it may not be independent of treatment effects [1].",
+       "label": "unsupported",
+       "entailment": 0.0008,
+       "contradiction": 0.0052
+      },
+      {
+       "claim": "The score's predictive accuracy for mortality varies depending on the timing of the score and the presence of organ failure [2, 3].",
+       "label": "unsupported",
+       "entailment": 0.002,
+       "contradiction": 0.2838
+      },
+      {
+       "claim": "Increased sampling rates of haemodynamic and laboratory data improve the APACHE II score's predictive power for hospital death [5].",
+       "label": "unsupported",
+       "entailment": 0.0048,
+       "contradiction": 0.4421
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Detailed analysis of sputum and systemic inflammation in asthma phenotypes: are paucigranulocytic asthmatics really non-inflammatory?",
+   "gold": "maybe",
+   "status": "verified",
+   "attempts": [
+    {
+     "answer": "Paucigranulocytic asthma phenotypes exhibit higher total non-squamous cell counts in sputum compared to eosinophilic asthma and healthy subjects [1]. However, eosinophils are increased in all asthma phenotypes, including paucigranulocytic asthma [1]. Paucigranulocytic asthmatics also have increased absolute blood eosinophils compared to healthy subjects [1].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "Paucigranulocytic asthma phenotypes exhibit higher total non-squamous cell counts in sputum compared to eosinophilic asthma and healthy subjects [1].",
+       "label": "supported",
+       "entailment": 0.9857,
+       "contradiction": 0.9984
+      },
+      {
+       "claim": "However, eosinophils are increased in all asthma phenotypes, including paucigranulocytic asthma [1].",
+       "label": "supported",
+       "entailment": 0.9821,
+       "contradiction": 0.0059
+      },
+      {
+       "claim": "Paucigranulocytic asthmatics also have increased absolute blood eosinophils compared to healthy subjects [1].",
+       "label": "supported",
+       "entailment": 0.997,
+       "contradiction": 0.175
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Is portable ultrasonography accurate in the evaluation of Schanz pin placement during extremity fracture fixation in austere environments?",
+   "gold": "yes",
+   "status": "verified",
+   "attempts": [
+    {
+     "answer": "Portable ultrasonography underestimates Schanz pin protrusion measurements by an average of 10 percent over a range of 5 to 18 mm, with good correlation in the 5 to 12 mm range [1]. However, it is not established for diagnosing fractures [4].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "Portable ultrasonography underestimates Schanz pin protrusion measurements by an average of 10 percent over a range of 5 to 18 mm, with good correlation in the 5 to 12 mm range [1].",
+       "label": "supported",
+       "entailment": 0.9853,
+       "contradiction": 0.183
+      },
+      {
+       "claim": "However, it is not established for diagnosing fractures [4].",
+       "label": "supported",
+       "entailment": 0.9862,
+       "contradiction": 0.9993
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Can dobutamine stress echocardiography induce cardiac troponin elevation?",
+   "gold": "no",
+   "status": "abstained",
+   "attempts": [
+    {
+     "answer": "Dobutamine stress echocardiography (DSE) can induce cardiac troponin elevation in patients with ischemic heart disease undergoing the test, as indicated by elevated cTnI levels observed in some patients after DSE. However, in the study mentioned, none of the patients had elevated cTnI 18-24 hours after the DSE [1].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "Dobutamine stress echocardiography (DSE) can induce cardiac troponin elevation in patients with ischemic heart disease undergoing the test, as indicated by elevated cTnI levels observed in some patients after DSE.",
+       "label": "unsupported",
+       "entailment": 0.0827,
+       "contradiction": 0.9631
+      },
+      {
+       "claim": "However, in the study mentioned, none of the patients had elevated cTnI 18-24 hours after the DSE [1].",
+       "label": "unsupported",
+       "entailment": 0.0025,
+       "contradiction": 0.1688
+      }
+     ]
+    },
+    {
+     "answer": "Dobutamine stress echocardiography (DSE) does not induce cardiac troponin elevation in all patients, as none of the patients had elevated cTnI 18-24 hours after the DSE [1]. However, the passage does not provide enough information to determine if DSE can induce troponin elevation in all cases or if it is specific to certain conditions or patient populations.",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "Dobutamine stress echocardiography (DSE) does not induce cardiac troponin elevation in all patients, as none of the patients had elevated cTnI 18-24 hours after the DSE [1].",
+       "label": "unsupported",
+       "entailment": 0.0665,
+       "contradiction": 0.9728
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Is a mandatory general surgery rotation necessary in the surgical clerkship?",
+   "gold": "no",
+   "status": "abstained",
+   "attempts": [
+    {
+     "answer": "A mandatory general surgery rotation is not necessary in the surgical clerkship as data showed no differences in scores between groups with and without it [1].",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "A mandatory general surgery rotation is not necessary in the surgical clerkship as data showed no differences in scores between groups with and without it [1].",
+       "label": "contradicted",
+       "entailment": 0.0045,
+       "contradiction": 0.9867
+      }
+     ]
+    },
+    {
+     "answer": "A mandatory general surgery rotation is not necessary in the surgical clerkship as data showed no differences in scores between groups with and without it [1]. The study found that equal mastery of surgical clerkship objectives can be obtained without a mandatory general surgery rotation [1].",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "A mandatory general surgery rotation is not necessary in the surgical clerkship as data showed no differences in scores between groups with and without it [1].",
+       "label": "contradicted",
+       "entailment": 0.0045,
+       "contradiction": 0.9867
+      },
+      {
+       "claim": "The study found that equal mastery of surgical clerkship objectives can be obtained without a mandatory general surgery rotation [1].",
+       "label": "contradicted",
+       "entailment": 0.0881,
+       "contradiction": 0.9915
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Necrotizing fasciitis: an indication for hyperbaric oxygenation therapy?",
+   "gold": "no",
+   "status": "verified",
+   "attempts": [
+    {
+     "answer": "Hyperbaric oxygenation (HBO) has been recommended as an adjunct therapy for necrotizing fasciitis (NF) to improve patient mortality and outcomes, but its effectiveness remains controversial. A retrospective study found that the mortality rate was higher in the HBO group compared to the non-HBO group, and the number of surgical d\u00e9bridements required was significantly higher in the HBO group [1].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "Hyperbaric oxygenation (HBO) has been recommended as an adjunct therapy for necrotizing fasciitis (NF) to improve patient mortality and outcomes, but its effectiveness remains controversial.",
+       "label": "supported",
+       "entailment": 0.9958,
+       "contradiction": 0.9999
+      },
+      {
+       "claim": "A retrospective study found that the mortality rate was higher in the HBO group compared to the non-HBO group",
+       "label": "contradicted",
+       "entailment": 0.0031,
+       "contradiction": 0.9999
+      },
+      {
+       "claim": "The number of surgical d\u00e9bridements required was significantly higher in the HBO group [1].",
+       "label": "supported",
+       "entailment": 0.9963,
+       "contradiction": 0.9996
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Can increases in the cigarette tax rate be linked to cigarette retail prices?",
+   "gold": "no",
+   "status": "verified",
+   "attempts": [
+    {
+     "answer": "Increases in the cigarette tax rate do not necessarily lead to higher retail prices, as seen in China where the Chinese State Tobacco Monopoly Administration ensured retail prices remained unchanged despite a tax increase [1]. However, in the United States, cigarette prices increased alongside tobacco marketing expenditures during the 1979-1989 period [2]. Therefore, the relationship between cigarette tax rates and retail prices can vary depending on the regulatory environment and enforcement.",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "Increases in the cigarette tax rate do not necessarily lead to higher retail prices, as seen in China where the Chinese State Tobacco Monopoly Administration ensured retail prices remained unchanged despite a tax increase [1].",
+       "label": "supported",
+       "entailment": 0.9953,
+       "contradiction": 0.0015
+      },
+      {
+       "claim": "However, in the United States, cigarette prices increased alongside tobacco marketing expenditures during the 1979-1989 period [2].",
+       "label": "unsupported",
+       "entailment": 0.0021,
+       "contradiction": 0.0028
+      },
+      {
+       "claim": "Therefore, the relationship between cigarette tax rates and retail prices can vary depending on the regulatory environment and enforcement.",
+       "label": "supported",
+       "entailment": 0.5851,
+       "contradiction": 0.0047
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Diagnostic and therapeutic ureteroscopy: is dilatation of ureteral meatus always necessary?",
+   "gold": "no",
+   "status": "abstained",
+   "attempts": [
+    {
+     "answer": "Ureteral meatus dilatation is not always necessary for ureteroscopy. In a study comparing ureteroscopy with and without dilatation, there were no statistically significant differences in success rates or complications between the two groups [1]. However, another study found that dilatation was required in 13 patients to successfully place a double-J stent [2].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "Ureteral meatus dilatation is not always necessary for ureteroscopy.",
+       "label": "supported",
+       "entailment": 0.6535,
+       "contradiction": 0.6848
+      },
+      {
+       "claim": "In a study comparing ureteroscopy with and without dilatation, there were no statistically significant differences in success rates or complications between the two groups [1].",
+       "label": "contradicted",
+       "entailment": 0.005,
+       "contradiction": 0.9999
+      },
+      {
+       "claim": "However, another study found that dilatation was required in 13 patients to successfully place a double-J stent [2].",
+       "label": "unsupported",
+       "entailment": 0.0003,
+       "contradiction": 0.0165
+      }
+     ]
+    },
+    {
+     "answer": "The evidence does not directly support the claim that dilatation of the ureteral meatus is always necessary for diagnostic or therapeutic ureteroscopy. In one study, ureteroscopy was performed without dilatation in 95 cases, and there were no statistically significant differences in success rates or complications compared to those with dilatation [1]. However, another study found that dilatation was required in 13 patients to successfully place a double-J stent [2].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "The evidence does not directly support the claim that dilatation of the ureteral meatus is always necessary for diagnostic or therapeutic ureteroscopy.",
+       "label": "contradicted",
+       "entailment": 0.0147,
+       "contradiction": 0.9846
+      },
+      {
+       "claim": "In one study, ureteroscopy was performed without dilatation in 95 cases",
+       "label": "supported",
+       "entailment": 0.7807,
+       "contradiction": 0.9996
+      },
+      {
+       "claim": "There were no statistically significant differences in success rates or complications compared to those with dilatation [1].",
+       "label": "contradicted",
+       "entailment": 0.0419,
+       "contradiction": 0.9998
+      },
+      {
+       "claim": "However, another study found that dilatation was required in 13 patients to successfully place a double-J stent [2].",
+       "label": "unsupported",
+       "entailment": 0.0003,
+       "contradiction": 0.0165
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Does rugby headgear prevent concussion?",
+   "gold": "maybe",
+   "status": "verified",
+   "attempts": [
+    {
+     "answer": "Rugby headgear is believed by players to help prevent concussions, but coaches are less convinced of its effectiveness. Despite this belief, only a minority of players actually wear headgear, citing reasons such as it not being mandatory, discomfort, and cost. [1]",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "Rugby headgear is believed by players to help prevent concussions, but coaches are less convinced of its effectiveness.",
+       "label": "unsupported",
+       "entailment": 0.0808,
+       "contradiction": 0.224
+      },
+      {
+       "claim": "Despite this belief, only a minority of players actually wear headgear, citing reasons such as it not being mandatory, discomfort, and cost. [1]",
+       "label": "supported",
+       "entailment": 0.998,
+       "contradiction": 0.1919
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Living in an urban environment and non-communicable disease risk in Thailand: Does timing matter?",
+   "gold": "yes",
+   "status": "abstained",
+   "attempts": [
+    {
+     "answer": "The study found that both early-life urban exposure and the proportion of urban life years were independently associated with increased risk factors for non-communicable diseases (NCDs) in Thailand [1]. However, the timing of urban exposure might influence susceptibility to certain biological risk factors [1].",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "The study found that both early-life urban exposure and the proportion of urban life years were independently associated with increased risk factors for non-communicable diseases (NCDs) in Thailand [1].",
+       "label": "unsupported",
+       "entailment": 0.1205,
+       "contradiction": 0.9069
+      },
+      {
+       "claim": "However, the timing of urban exposure might influence susceptibility to certain biological risk factors [1].",
+       "label": "unsupported",
+       "entailment": 0.0025,
+       "contradiction": 0.0006
+      }
+     ]
+    },
+    {
+     "answer": "The timing of urban exposure in Thailand is associated with increased risk factors for non-communicable diseases (NCDs), as both early-life urban exposure and the proportion of urban life years independently contribute to this [1]. Additionally, people who spent their early life in an urban area may be more susceptible to the effects of increasing urban life years compared to those who grew up in rural areas [1].",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "The timing of urban exposure in Thailand is associated with increased risk factors for non-communicable diseases (NCDs), as both early-life urban exposure and the proportion of urban life years independently contribute to this [1].",
+       "label": "unsupported",
+       "entailment": 0.0051,
+       "contradiction": 0.0775
+      },
+      {
+       "claim": "Additionally, people who spent their early life in an urban area may be more susceptible to the effects of increasing urban life years compared to those who grew up in rural areas [1].",
+       "label": "unsupported",
+       "entailment": 0.003,
+       "contradiction": 0.0007
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Laparoscopic-assisted ileocolic resections in patients with Crohn's disease: are abscesses, phlegmons, or recurrent disease contraindications?",
+   "gold": "no",
+   "status": "abstained",
+   "attempts": [
+    {
+     "answer": "Laparoscopic-assisted ileocolic resections in patients with Crohn's disease are not contraindicated by abscesses, phlegmons, or recurrent disease at a previous ileocolic anastomosis, as these factors were compared with other patients and did not show significantly higher morbidity or conversion rates [1]. However, operative blood loss and time were greater in patients with these conditions compared to those without [1].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "Laparoscopic-assisted ileocolic resections in patients with Crohn's disease are not contraindicated by abscesses, phlegmons, or recurrent disease at a previous ileocolic anastomosis, as these factors were compared with other patients and did not show significantly higher morbidity or conversion rates [1].",
+       "label": "contradicted",
+       "entailment": 0.0021,
+       "contradiction": 0.998
+      },
+      {
+       "claim": "However, operative blood loss and time were greater in patients with these conditions compared to those without [1].",
+       "label": "unsupported",
+       "entailment": 0.0098,
+       "contradiction": 0.1348
+      }
+     ]
+    },
+    {
+     "answer": "Laparoscopic-assisted ileocolic resections in patients with Crohn's disease are not contraindicated by abscesses, phlegmons, or recurrent disease at a previous ileocolic anastomosis, as these factors were compared with other patients and did not show significantly higher morbidity or conversion rates [1]. However, operative blood loss and time were greater in patients with these conditions compared to those without [1].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "Laparoscopic-assisted ileocolic resections in patients with Crohn's disease are not contraindicated by abscesses, phlegmons, or recurrent disease at a previous ileocolic anastomosis, as these factors were compared with other patients and did not show significantly higher morbidity or conversion rates [1].",
+       "label": "contradicted",
+       "entailment": 0.0021,
+       "contradiction": 0.998
+      },
+      {
+       "claim": "However, operative blood loss and time were greater in patients with these conditions compared to those without [1].",
+       "label": "unsupported",
+       "entailment": 0.0098,
+       "contradiction": 0.1348
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Does HER2 immunoreactivity provide prognostic information in locally advanced urothelial carcinoma patients receiving adjuvant M-VEC chemotherapy?",
+   "gold": "maybe",
+   "status": "verified",
+   "attempts": [
+    {
+     "answer": "HER2 immunoreactivity was significantly associated with progression-free survival (PFS) and disease-specific overall survival (OS) in locally advanced urothelial carcinoma patients receiving adjuvant M-VEC chemotherapy, as indicated by univariate analysis [1]. However, it was not a significant factor in multivariate analysis for these patients [1].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "HER2 immunoreactivity was significantly associated with progression-free survival (PFS) and disease-specific overall survival (OS) in locally advanced urothelial carcinoma patients receiving adjuvant M-VEC chemotherapy, as indicated by univariate analysis [1].",
+       "label": "supported",
+       "entailment": 0.6813,
+       "contradiction": 0.9992
+      },
+      {
+       "claim": "However, it was not a significant factor in multivariate analysis for these patients [1].",
+       "label": "supported",
+       "entailment": 0.9269,
+       "contradiction": 0.9973
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Do inhaled steroids differ from cromones in terms of hospital admission rates for asthma in children?",
+   "gold": "yes",
+   "status": "regenerated",
+   "attempts": [
+    {
+     "answer": "Inhaled steroids appear to result in lower hospital admission rates for asthma in children compared to cromones, as evidenced by fewer total and first admissions, hospital days, and readmissions in the Oulu province where inhaled steroids were more commonly used [1]. However, there is no direct comparison provided between inhaled steroids and cromones in terms of hospital admission rates specifically for children in the provided evidence.",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "Inhaled steroids appear to result in lower hospital admission rates for asthma in children compared to cromones, as evidenced by fewer total and first admissions, hospital days",
+       "label": "supported",
+       "entailment": 0.9948,
+       "contradiction": 0.6245
+      },
+      {
+       "claim": "Readmissions in the Oulu province where inhaled steroids were more commonly used [1].",
+       "label": "unsupported",
+       "entailment": 0.0762,
+       "contradiction": 0.6088
+      },
+      {
+       "claim": "However, there is no direct comparison provided between inhaled steroids and cromones in terms of hospital admission rates specifically for children in the provided evidence.",
+       "label": "unsupported",
+       "entailment": 0.0032,
+       "contradiction": 0.0145
+      }
+     ]
+    },
+    {
+     "answer": "The evidence suggests that inhaled steroids are associated with lower hospital admission rates for asthma in children compared to cromones, as indicated by the lower total and first admissions in the Oulu province where inhaled steroids were more commonly used [1]. However, there is no direct comparison provided between inhaled steroids and cromones in terms of hospital admission rates specifically for children in the provided evidence.",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "The evidence suggests that inhaled steroids are associated with lower hospital admission rates for asthma in children compared to cromones, as indicated by the lower total and first admissions in the Oulu province where inhaled steroids were more commonly used [1].",
+       "label": "supported",
+       "entailment": 0.9944,
+       "contradiction": 0.9958
+      },
+      {
+       "claim": "However, there is no direct comparison provided between inhaled steroids and cromones in terms of hospital admission rates specifically for children in the provided evidence.",
+       "label": "unsupported",
+       "entailment": 0.0032,
+       "contradiction": 0.0145
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Is vitamin D deficiency a feature of pediatric celiac disease?",
+   "gold": "no",
+   "status": "abstained",
+   "attempts": [
+    {
+     "answer": "Vitamin D deficiency was not found to differ between prepubertal children with celiac disease and non-CD children in the study [1]. However, a deficient intake of vitamin D was found in both diets of children with celiac disease in another study [3].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "Vitamin D deficiency was not found to differ between prepubertal children with celiac disease and non-CD children in the study [1].",
+       "label": "unsupported",
+       "entailment": 0.0018,
+       "contradiction": 0.081
+      },
+      {
+       "claim": "However, a deficient intake of vitamin D was found in both diets of children with celiac disease in another study [3].",
+       "label": "unsupported",
+       "entailment": 0.0006,
+       "contradiction": 0.0434
+      }
+     ]
+    },
+    {
+     "answer": "Vitamin D deficiency was not found to differ between prepubertal children with celiac disease and non-CD children in the study [1]. However, a deficient intake of vitamin D was found in both diets of children with celiac disease in another study [3].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "Vitamin D deficiency was not found to differ between prepubertal children with celiac disease and non-CD children in the study [1].",
+       "label": "unsupported",
+       "entailment": 0.0018,
+       "contradiction": 0.081
+      },
+      {
+       "claim": "However, a deficient intake of vitamin D was found in both diets of children with celiac disease in another study [3].",
+       "label": "unsupported",
+       "entailment": 0.0006,
+       "contradiction": 0.0434
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Do parents recall and understand children's weight status information after BMI screening?",
+   "gold": "maybe",
+   "status": "regenerated",
+   "attempts": [
+    {
+     "answer": "Parents can recall some information about their child's weight status after BMI screening, but their understanding of the measurements is limited. Forty-four percent of parents underestimated children's body size using word descriptions and 47% underestimated using figures [4]. Only 94% of parents could correctly recall their child's weight status, but fewer than 10 could accurately describe what the measurements meant [1].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "Parents can recall some information about their child's weight status after BMI screening, but their understanding of the measurements is limited.",
+       "label": "contradicted",
+       "entailment": 0.0222,
+       "contradiction": 0.9833
+      },
+      {
+       "claim": "Forty-four percent of parents underestimated children's body size using word descriptions and 47% underestimated using figures [4].",
+       "label": "contradicted",
+       "entailment": 0.031,
+       "contradiction": 0.9993
+      },
+      {
+       "claim": "Only 94% of parents could correctly recall their child's weight status, but fewer than 10 could accurately describe what the measurements meant [1].",
+       "label": "supported",
+       "entailment": 0.9975,
+       "contradiction": 0.9995
+      }
+     ]
+    },
+    {
+     "answer": "Parents can recall some information about their child's weight status after BMI screening, but fewer than 10 parents could accurately describe what the measurements meant [1]. Overall, 94% of parents were able to correctly recall their child's weight status, but fewer than 10 parents could accurately describe what the measurements meant [1].",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "Parents can recall some information about their child's weight status after BMI screening, but fewer than 10 parents could accurately describe what the measurements meant [1].",
+       "label": "contradicted",
+       "entailment": 0.0175,
+       "contradiction": 0.9962
+      },
+      {
+       "claim": "Overall, 94% of parents were able to correctly recall their child's weight status, but fewer than 10 parents could accurately describe what the measurements meant [1].",
+       "label": "supported",
+       "entailment": 0.9982,
+       "contradiction": 0.9994
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Is the covering of the resection margin after distal pancreatectomy advantageous?",
+   "gold": "no",
+   "status": "verified",
+   "attempts": [
+    {
+     "answer": "The systematic analysis found no significant difference in postoperative complications between patients with and without coverage of the resection margins after distal pancreatectomy [1]. However, the study did not reach statistical significance regarding the incidence of pancreatic fistulas in patients with coverage versus those without [1].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "The systematic analysis found no significant difference in postoperative complications between patients with and without coverage of the resection margins after distal pancreatectomy [1].",
+       "label": "contradicted",
+       "entailment": 0.0187,
+       "contradiction": 0.9992
+      },
+      {
+       "claim": "However, the study did not reach statistical significance regarding the incidence of pancreatic fistulas in patients with coverage versus those without [1].",
+       "label": "supported",
+       "entailment": 0.9979,
+       "contradiction": 0.0125
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Are patients with diabetes receiving the same message from dietitians and nurses?",
+   "gold": "no",
+   "status": "verified",
+   "attempts": [
+    {
+     "answer": "The study found no significant differences between registered dietitian (RD) and registered nurse (RN) certified diabetes educators (CDEs) in typical carbohydrate recommendations for diabetes treatment [1]. However, RDs were more likely to recommend fiber intake or the glycemic index compared to RNs [1].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "The study found no significant differences between registered dietitian (RD) and registered nurse (RN) certified diabetes educators (CDEs) in typical carbohydrate recommendations for diabetes treatment [1].",
+       "label": "supported",
+       "entailment": 0.9974,
+       "contradiction": 0.9998
+      },
+      {
+       "claim": "However, RDs were more likely to recommend fiber intake or the glycemic index compared to RNs [1].",
+       "label": "supported",
+       "entailment": 0.9983,
+       "contradiction": 0.1119
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Oral mucocele/ranula: Another human immunodeficiency virus-related salivary gland disease?",
+   "gold": "yes",
+   "status": "verified",
+   "attempts": [
+    {
+     "answer": "Oral mucoceles/ranulas are more commonly found in HIV-positive patients, with a significant proportion of HIV-positive patients presenting with ranulas. The study found that HIV-positive patients were statistically more likely to have both simple and plunging ranulas compared to HIV-negative patients [1].",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "Oral mucoceles/ranulas are more commonly found in HIV-positive patients, with a significant proportion of HIV-positive patients presenting with ranulas.",
+       "label": "supported",
+       "entailment": 0.9943,
+       "contradiction": 0.9995
+      },
+      {
+       "claim": "The study found that HIV-positive patients were statistically more likely to have both simple and plunging ranulas compared to HIV-negative patients [1].",
+       "label": "supported",
+       "entailment": 0.9982,
+       "contradiction": 0.9993
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Knee extensor strength, dynamic stability, and functional ambulation: are they related in Parkinson's disease?",
+   "gold": "yes",
+   "status": "verified",
+   "attempts": [
+    {
+     "answer": "Knee extensor strength, dynamic stability, and functional ambulation are related in Parkinson's disease, as knee extensor strength positively correlates with dynamic postural stability and negatively correlates with disease severity [1]. Additionally, dynamic postural stability is positively correlated with functional ambulation [1].",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "Knee extensor strength, dynamic stability, and functional ambulation are related in Parkinson's disease, as knee extensor strength positively correlates with dynamic postural stability and negatively correlates with disease severity [1].",
+       "label": "supported",
+       "entailment": 0.9943,
+       "contradiction": 0.9984
+      },
+      {
+       "claim": "Additionally, dynamic postural stability is positively correlated with functional ambulation [1].",
+       "label": "supported",
+       "entailment": 0.9965,
+       "contradiction": 0.9682
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Cardiogenic shock complicating acute myocardial infarction in elderly patients: does admission to a tertiary center improve survival?",
+   "gold": "no",
+   "status": "verified",
+   "attempts": [
+    {
+     "answer": "Admission to a tertiary center with revascularization services does not significantly improve 30-day or 1-year mortality for elderly patients with acute myocardial infarction complicated by cardiogenic shock [2]. Elderly patients with cardiogenic shock had a weaker trend toward worse outcomes compared to younger patients with shock [1].",
+     "verdict": "no",
+     "claims": [
+      {
+       "claim": "Admission to a tertiary center with revascularization services does not significantly improve 30-day or 1-year mortality for elderly patients with acute myocardial infarction complicated by cardiogenic shock [2].",
+       "label": "contradicted",
+       "entailment": 0.0054,
+       "contradiction": 0.9895
+      },
+      {
+       "claim": "Elderly patients with cardiogenic shock had a weaker trend toward worse outcomes compared to younger patients with shock [1].",
+       "label": "supported",
+       "entailment": 0.9965,
+       "contradiction": 0.0544
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Hearing loss: an unknown complication of pre-eclampsia?",
+   "gold": "yes",
+   "status": "verified",
+   "attempts": [
+    {
+     "answer": "Hearing loss was found to be significantly higher in patients with pre-eclampsia compared to normotensive pregnant controls [1]. This suggests that hearing loss could be an unknown complication of pre-eclampsia.",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "Hearing loss was found to be significantly higher in patients with pre-eclampsia compared to normotensive pregnant controls [1].",
+       "label": "supported",
+       "entailment": 0.9971,
+       "contradiction": 0.9071
+      },
+      {
+       "claim": "This suggests that hearing loss could be an unknown complication of pre-eclampsia.",
+       "label": "unsupported",
+       "entailment": 0.0003,
+       "contradiction": 0.9566
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Does spontaneous remission occur in polyarteritis nodosa?",
+   "gold": "yes",
+   "status": "abstained",
+   "attempts": [
+    {
+     "answer": "Spontaneous remission of polyarteritis nodosa (PAN) has been observed in a case study. A 51-year-old woman with PAN symptoms experienced a complete remission of clinical and biological symptoms within two weeks without immunosuppressive treatment, and subsequent renal arteriography confirmed the diagnosis three months later [1].",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "Spontaneous remission of polyarteritis nodosa (PAN) has been observed in a case study.",
+       "label": "contradicted",
+       "entailment": 0.0116,
+       "contradiction": 0.9998
+      },
+      {
+       "claim": "A 51-year-old woman with PAN symptoms experienced a complete remission of clinical and biological symptoms within two weeks without immunosuppressive treatment",
+       "label": "contradicted",
+       "entailment": 0.0019,
+       "contradiction": 0.9966
+      },
+      {
+       "claim": "Subsequent renal arteriography confirmed the diagnosis three months later [1].",
+       "label": "supported",
+       "entailment": 0.9977,
+       "contradiction": 0.4096
+      }
+     ]
+    },
+    {
+     "answer": "Spontaneous remission of polyarteritis nodosa (PAN) has been observed in a case study [1]. A 51-year-old woman with PAN symptoms experienced a complete remission of clinical and biological symptoms within two weeks without immunosuppressive treatment [1].",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "Spontaneous remission of polyarteritis nodosa (PAN) has been observed in a case study [1].",
+       "label": "contradicted",
+       "entailment": 0.0116,
+       "contradiction": 0.9998
+      },
+      {
+       "claim": "A 51-year-old woman with PAN symptoms experienced a complete remission of clinical and biological symptoms within two weeks without immunosuppressive treatment [1].",
+       "label": "contradicted",
+       "entailment": 0.0005,
+       "contradiction": 0.9979
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Does use of hydrophilic guidewires significantly improve technical success rates of peripheral PTA?",
+   "gold": "maybe",
+   "status": "abstained",
+   "attempts": [
+    {
+     "answer": "The use of hydrophilic guidewires significantly improved the technical success rates of peripheral PTA, particularly in iliac occlusions and femoral stenosis and occlusions. In iliac occlusions, the success rate increased from 60% with conventional wires to 96% with hydrophilic guidewires [1]. However, there was no significant difference in the success of iliac stenosis PTA, but there were significant changes in the success rates of PTA performed for SFA stenosis and iliac and SFA occlusions [1].",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "The use of hydrophilic guidewires significantly improved the technical success rates of peripheral PTA, particularly in iliac occlusions and femoral stenosis and occlusions.",
+       "label": "contradicted",
+       "entailment": 0.0171,
+       "contradiction": 0.9956
+      },
+      {
+       "claim": "In iliac occlusions, the success rate increased from 60% with conventional wires to 96% with hydrophilic guidewires [1].",
+       "label": "contradicted",
+       "entailment": 0.0124,
+       "contradiction": 0.9992
+      },
+      {
+       "claim": "However, there was no significant difference in the success of iliac stenosis PTA, but there were significant changes in the success rates of PTA performed for SFA stenosis and iliac and SFA occlusions [1].",
+       "label": "supported",
+       "entailment": 0.9963,
+       "contradiction": 0.012
+      }
+     ]
+    },
+    {
+     "answer": "The use of hydrophilic guidewires significantly improved the technical success rates of peripheral PTA, especially in iliac occlusions and femoral stenosis and occlusions [1]. In iliac occlusions, the success rate increased from 60% with conventional wires to 96% with hydrophilic guidewires [1].",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "The use of hydrophilic guidewires significantly improved the technical success rates of peripheral PTA, especially in iliac occlusions and femoral stenosis and occlusions [1].",
+       "label": "contradicted",
+       "entailment": 0.0141,
+       "contradiction": 0.996
+      },
+      {
+       "claim": "In iliac occlusions, the success rate increased from 60% with conventional wires to 96% with hydrophilic guidewires [1].",
+       "label": "contradicted",
+       "entailment": 0.0124,
+       "contradiction": 0.9992
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Does anastomotic leakage affect functional outcome after rectal resection for cancer?",
+   "gold": "no",
+   "status": "regenerated",
+   "attempts": [
+    {
+     "answer": "Anastomotic leakage does not significantly affect continence function or sphincter function after rectal resection for cancer [1]. However, there is a higher rate of perioperative complications in patients with anastomotic leaks [2].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "Anastomotic leakage does not significantly affect continence function or sphincter function after rectal resection for cancer [1].",
+       "label": "contradicted",
+       "entailment": 0.0118,
+       "contradiction": 0.9995
+      },
+      {
+       "claim": "However, there is a higher rate of perioperative complications in patients with anastomotic leaks [2].",
+       "label": "unsupported",
+       "entailment": 0.0052,
+       "contradiction": 0.0015
+      }
+     ]
+    },
+    {
+     "answer": "Anastomotic leakage does not significantly affect continence function after rectal resection for cancer [1]. The study found no significant difference in continence scores between patients with anastomotic leakage and those without complications [1].",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "Anastomotic leakage does not significantly affect continence function after rectal resection for cancer [1].",
+       "label": "contradicted",
+       "entailment": 0.0098,
+       "contradiction": 0.9988
+      },
+      {
+       "claim": "The study found no significant difference in continence scores between patients with anastomotic leakage and those without complications [1].",
+       "label": "supported",
+       "entailment": 0.9981,
+       "contradiction": 0.9998
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "30-Day and 1-year mortality in emergency general surgery laparotomies: an area of concern and need for improvement?",
+   "gold": "maybe",
+   "status": "abstained",
+   "attempts": [
+    {
+     "answer": "The study found that 30-day mortality following emergency laparotomy was 12% in patients under 70 and 22% in those over 70, with 1-year mortality being 15% in younger patients and 38% in older patients [1]. These findings highlight the need for improved care and strategies to reduce mortality in this patient group.",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "The study found that 30-day mortality following emergency laparotomy was 12% in patients under 70 and 22% in those over 70, with 1-year mortality being 15% in younger patients and 38% in older patients [1].",
+       "label": "contradicted",
+       "entailment": 0.0141,
+       "contradiction": 0.9997
+      },
+      {
+       "claim": "These findings highlight the need for improved care and strategies to reduce mortality in this patient group.",
+       "label": "unsupported",
+       "entailment": 0.0016,
+       "contradiction": 0.1406
+      }
+     ]
+    },
+    {
+     "answer": "The study analyzed 30-day mortality following emergency laparotomy, finding it was 12% in patients under 70 and 22% in those over 70 [1]. Additionally, 1-year mortality was 15% in patients under 70 and 38% in those over 70 [1]. These findings highlight the need for improved care and strategies to reduce mortality in this patient group [1].",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "The study analyzed 30-day mortality following emergency laparotomy, finding it was 12% in patients under 70 and 22% in those over 70 [1].",
+       "label": "contradicted",
+       "entailment": 0.0128,
+       "contradiction": 0.9996
+      },
+      {
+       "claim": "Additionally, 1-year mortality was 15% in patients under 70 and 38% in those over 70 [1].",
+       "label": "unsupported",
+       "entailment": 0.0007,
+       "contradiction": 0.9632
+      },
+      {
+       "claim": "These findings highlight the need for improved care and strategies to reduce mortality in this patient group [1].",
+       "label": "unsupported",
+       "entailment": 0.0016,
+       "contradiction": 0.1406
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Is hypoalbuminemia an independent prognostic factor in patients with gastric cancer?",
+   "gold": "no",
+   "status": "abstained",
+   "attempts": [
+    {
+     "answer": "Hypoalbuminemia is not an independent prognostic factor in patients with gastric cancer, as it was no longer a significant predictor after adjusting for other variables like stage and treatment [1].",
+     "verdict": "no",
+     "claims": [
+      {
+       "claim": "Hypoalbuminemia is not an independent prognostic factor in patients with gastric cancer, as it was no longer a significant predictor after adjusting for other variables like stage and treatment [1].",
+       "label": "unsupported",
+       "entailment": 0.0012,
+       "contradiction": 0.0931
+      }
+     ]
+    },
+    {
+     "answer": "Hypoalbuminemia is an independent prognostic factor in patients with type B acute aortic dissection, as it was associated with a significantly lower survival rate and was an independent predictor of long-term mortality [5]. Hypoalbuminemia is also an independent predictor of organ dysfunction in patients with severe burns [4].",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "Hypoalbuminemia is an independent prognostic factor in patients with type B acute aortic dissection, as it was associated with a significantly lower survival rate and was an independent predictor of long-term mortality [5].",
+       "label": "unsupported",
+       "entailment": 0.0039,
+       "contradiction": 0.8934
+      },
+      {
+       "claim": "Hypoalbuminemia is also an independent predictor of organ dysfunction in patients with severe burns [4].",
+       "label": "unsupported",
+       "entailment": 0.0014,
+       "contradiction": 0.1724
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Diabetes mellitus among Swedish art glass workers--an effect of arsenic exposure?",
+   "gold": "no",
+   "status": "abstained",
+   "attempts": [
+    {
+     "answer": "The study found a slightly elevated risk of diabetes mellitus among Swedish art glass workers, particularly those with high exposure to arsenic [1]. However, the evidence specifically linking diabetes mellitus to arsenic exposure in this context is not conclusive.",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "The study found a slightly elevated risk of diabetes mellitus among Swedish art glass workers, particularly those with high exposure to arsenic [1].",
+       "label": "unsupported",
+       "entailment": 0.0377,
+       "contradiction": 0.9695
+      },
+      {
+       "claim": "However, the evidence specifically linking diabetes mellitus to arsenic exposure in this context is not conclusive.",
+       "label": "unsupported",
+       "entailment": 0.0015,
+       "contradiction": 0.1266
+      }
+     ]
+    },
+    {
+     "answer": "The study found a slightly elevated risk of diabetes mellitus among Swedish art glass workers, especially those with high exposure to arsenic [1]. However, the evidence specifically linking diabetes mellitus to arsenic exposure in this context is not conclusive [1].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "The study found a slightly elevated risk of diabetes mellitus among Swedish art glass workers, especially those with high exposure to arsenic [1].",
+       "label": "unsupported",
+       "entailment": 0.0142,
+       "contradiction": 0.9686
+      },
+      {
+       "claim": "However, the evidence specifically linking diabetes mellitus to arsenic exposure in this context is not conclusive [1].",
+       "label": "unsupported",
+       "entailment": 0.0015,
+       "contradiction": 0.1266
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Is there a relationship between complex fractionated atrial electrograms recorded during atrial fibrillation and sinus rhythm fractionation?",
+   "gold": "no",
+   "status": "abstained",
+   "attempts": [
+    {
+     "answer": "There is no significant correlation between complex fractionated atrial electrograms recorded during atrial fibrillation and sinus rhythm fractionation [1]. The regions of sinus rhythm fractionation overlapped areas of wave-front collision 75% \u00b1 13% of the time [1].",
+     "verdict": "no",
+     "claims": [
+      {
+       "claim": "There is no significant correlation between complex fractionated atrial electrograms recorded during atrial fibrillation and sinus rhythm fractionation [1].",
+       "label": "contradicted",
+       "entailment": 0.0069,
+       "contradiction": 0.9997
+      },
+      {
+       "claim": "The regions of sinus rhythm fractionation overlapped areas of wave-front collision 75% \u00b1 13% of the time [1].",
+       "label": "contradicted",
+       "entailment": 0.0014,
+       "contradiction": 0.9983
+      }
+     ]
+    },
+    {
+     "answer": "The evidence does not directly support a relationship between complex fractionated atrial electrograms recorded during atrial fibrillation and sinus rhythm fractionation. The passages indicate that there is no significant correlation between complex fractionated atrial electrograms recorded during atrial fibrillation and sinus rhythm fractionation [1], and the regions of sinus rhythm fractionation overlapped areas of wave-front collision 75% \u00b1 13% of the time [1].",
+     "verdict": "no",
+     "claims": [
+      {
+       "claim": "The evidence does not directly support a relationship between complex fractionated atrial electrograms recorded during atrial fibrillation and sinus rhythm fractionation.",
+       "label": "supported",
+       "entailment": 0.7981,
+       "contradiction": 0.9996
+      },
+      {
+       "claim": "The passages indicate that there is no significant correlation between complex fractionated atrial electrograms recorded during atrial fibrillation and sinus rhythm fractionation [1]",
+       "label": "contradicted",
+       "entailment": 0.0025,
+       "contradiction": 0.9997
+      },
+      {
+       "claim": "The regions of sinus rhythm fractionation overlapped areas of wave-front collision 75% \u00b1 13% of the time [1].",
+       "label": "contradicted",
+       "entailment": 0.0014,
+       "contradiction": 0.9983
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Does growth hormone replacement therapy reduce mortality in adults with growth hormone deficiency?",
+   "gold": "no",
+   "status": "abstained",
+   "attempts": [
+    {
+     "answer": "Growth hormone replacement therapy does not appear to increase mortality in adults with growth hormone deficiency, as indicated by the lack of increased mortality or cancer incidence in the French cohort [2]. However, the effect of GH treatment on mortality in adults with GH deficiency remains to be established [1].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "Growth hormone replacement therapy does not appear to increase mortality in adults with growth hormone deficiency, as indicated by the lack of increased mortality or cancer incidence in the French cohort [2].",
+       "label": "contradicted",
+       "entailment": 0.0036,
+       "contradiction": 0.9982
+      },
+      {
+       "claim": "However, the effect of GH treatment on mortality in adults with GH deficiency remains to be established [1].",
+       "label": "contradicted",
+       "entailment": 0.0401,
+       "contradiction": 0.9868
+      }
+     ]
+    },
+    {
+     "answer": "The evidence suggests that growth hormone replacement therapy may not increase mortality in adults with growth hormone deficiency, as there was no increased mortality or cancer incidence observed in the French cohort [2]. However, the effect of GH treatment on mortality in adults with GH deficiency remains to be established [1].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "The evidence suggests that growth hormone replacement therapy may not increase mortality in adults with growth hormone deficiency, as there was no increased mortality or cancer incidence observed in the French cohort [2].",
+       "label": "contradicted",
+       "entailment": 0.0022,
+       "contradiction": 0.9973
+      },
+      {
+       "claim": "However, the effect of GH treatment on mortality in adults with GH deficiency remains to be established [1].",
+       "label": "contradicted",
+       "entailment": 0.0401,
+       "contradiction": 0.9868
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Can progression of valvar aortic stenosis be predicted accurately?",
+   "gold": "yes",
+   "status": "abstained",
+   "attempts": [
+    {
+     "answer": "The progression of valvar aortic stenosis can be predicted based on the degree of valvar calcification and the aortic valve opening area at initial catheterization, with specific thresholds indicating the likelihood of needing surgery in the following years [1]. However, the evidence provided does not directly address the accuracy of predicting progression over time, only the immediate need for surgery based on initial measurements.",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "The progression of valvar aortic stenosis can be predicted based on the degree of valvar calcification and the aortic valve opening area at initial catheterization, with specific thresholds indicating the likelihood of needing surgery in the following years [1].",
+       "label": "unsupported",
+       "entailment": 0.0069,
+       "contradiction": 0.964
+      }
+     ]
+    },
+    {
+     "answer": "The progression of valvar aortic stenosis can be predicted based on the degree of valvar calcification and the aortic valve opening area at initial catheterization, with specific thresholds indicating the likelihood of needing surgery in the following years [1]. The presence of complete regression of LVH after AVR is predicted by preoperative NT-proBNP levels, with a cut-off value of 440 pg/mL for NT-proBNP yielding a sensitivity of 72% and a specificity of 77% for predicting LVH regression after AVR [3].",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "The progression of valvar aortic stenosis can be predicted based on the degree of valvar calcification and the aortic valve opening area at initial catheterization, with specific thresholds indicating the likelihood of needing surgery in the following years [1].",
+       "label": "unsupported",
+       "entailment": 0.0069,
+       "contradiction": 0.964
+      },
+      {
+       "claim": "The presence of complete regression of LVH after AVR is predicted by preoperative NT-proBNP levels, with a cut-off value of 440 pg/mL for NT-proBNP yielding a sensitivity of 72% and a specificity of 77% for predicting LVH regression after AVR [3].",
+       "label": "contradicted",
+       "entailment": 0.0224,
+       "contradiction": 0.9997
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Regional anesthesia as compared with general anesthesia for surgery in geriatric patients with hip fracture: does it decrease morbidity, mortality, and health care costs?",
+   "gold": "no",
+   "status": "abstained",
+   "attempts": [
+    {
+     "answer": "Regional anesthesia for hip fracture surgery in geriatric patients does not appear to affect hospitalization costs compared to general anesthesia [1]. However, there are no statistically significant differences in in-hospital mortality or readmission rates between the two anesthesia groups [1].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "Regional anesthesia for hip fracture surgery in geriatric patients does not appear to affect hospitalization costs compared to general anesthesia [1].",
+       "label": "unsupported",
+       "entailment": 0.0016,
+       "contradiction": 0.2514
+      },
+      {
+       "claim": "However, there are no statistically significant differences in in-hospital mortality or readmission rates between the two anesthesia groups [1].",
+       "label": "unsupported",
+       "entailment": 0.1035,
+       "contradiction": 0.5808
+      }
+     ]
+    },
+    {
+     "answer": "Regional anesthesia for hip fracture surgery in geriatric patients does not appear to affect hospitalization costs compared to general anesthesia [1]. However, there are no statistically significant differences in in-hospital mortality or readmission rates between the two anesthesia groups [1].",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "Regional anesthesia for hip fracture surgery in geriatric patients does not appear to affect hospitalization costs compared to general anesthesia [1].",
+       "label": "unsupported",
+       "entailment": 0.0016,
+       "contradiction": 0.2514
+      },
+      {
+       "claim": "However, there are no statistically significant differences in in-hospital mortality or readmission rates between the two anesthesia groups [1].",
+       "label": "unsupported",
+       "entailment": 0.1035,
+       "contradiction": 0.5808
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Does concomitant anterior/apical repair during midurethral sling improve the overactive bladder component of mixed incontinence?",
+   "gold": "no",
+   "status": "verified",
+   "attempts": [
+    {
+     "answer": "Concomitant anterior/apical repair during midurethral sling surgery does not significantly improve the overactive bladder component of mixed incontinence compared to midurethral sling alone [1]. The study found no significant differences in the Overactive Bladder Questionnaire Symptom Severity change scores between the cohorts undergoing MUS alone and MUS with AA repair [1].",
+     "verdict": "no",
+     "claims": [
+      {
+       "claim": "Concomitant anterior/apical repair during midurethral sling surgery does not significantly improve the overactive bladder component of mixed incontinence compared to midurethral sling alone [1].",
+       "label": "contradicted",
+       "entailment": 0.1025,
+       "contradiction": 0.9958
+      },
+      {
+       "claim": "The study found no significant differences in the Overactive Bladder Questionnaire Symptom Severity change scores between the cohorts undergoing MUS alone and MUS with AA repair [1].",
+       "label": "supported",
+       "entailment": 0.9823,
+       "contradiction": 0.9997
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Does left atrial appendage (LAA) occlusion device alter the echocardiography and electrocardiogram parameters in patients with atrial fibrillation?",
+   "gold": "yes",
+   "status": "verified",
+   "attempts": [
+    {
+     "answer": "Left atrial appendage occlusion devices have been shown to cause slight changes in echocardiography and electrocardiogram parameters in patients with atrial fibrillation, including a measurable movement of the QRS electric axis, changes in heart rate, and mean-mean QT interval. However, there were no significant differences in echocardiographic parameters before and after device implantation, but there was an increase in left atrial and aortic root diameter during follow-up visits. [1]",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "Left atrial appendage occlusion devices have been shown to cause slight changes in echocardiography and electrocardiogram parameters in patients with atrial fibrillation, including a measurable movement of the QRS electric axis, changes in heart rate, and mean-mean QT interval.",
+       "label": "supported",
+       "entailment": 0.9918,
+       "contradiction": 0.9918
+      },
+      {
+       "claim": "However, there were no significant differences in echocardiographic parameters before and after device implantation, but there was an increase in left atrial and aortic root diameter during follow-up visits. [1]",
+       "label": "supported",
+       "entailment": 0.9972,
+       "contradiction": 0.9886
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Is primary angioplasty an acceptable alternative to thrombolysis?",
+   "gold": "yes",
+   "status": "verified",
+   "attempts": [
+    {
+     "answer": "Primary angioplasty is considered a feasible alternative to thrombolysis, with high patient satisfaction for some aspects of care at intervention sites [1]. However, patient satisfaction with discharge and aftercare was lower in both treatment groups [1].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "Primary angioplasty is considered a feasible alternative to thrombolysis, with high patient satisfaction for some aspects of care at intervention sites [1].",
+       "label": "unsupported",
+       "entailment": 0.0011,
+       "contradiction": 0.6873
+      },
+      {
+       "claim": "However, patient satisfaction with discharge and aftercare was lower in both treatment groups [1].",
+       "label": "supported",
+       "entailment": 0.994,
+       "contradiction": 0.9519
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Clinician assessment for acute chest syndrome in febrile patients with sickle cell disease: is it accurate enough?",
+   "gold": "no",
+   "status": "abstained",
+   "attempts": [
+    {
+     "answer": "Clinician assessment for acute chest syndrome in febrile patients with sickle cell disease may not be sufficiently accurate, as only 39% of ACS cases were predicted by physicians before obtaining CXR results [1]. Additionally, 61% of ACS cases were not clinically suspected by physicians before obtaining CXR, and no physical examination findings significantly helped identify ACS [1].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "Clinician assessment for acute chest syndrome in febrile patients with sickle cell disease may not be sufficiently accurate, as only 39% of ACS cases were predicted by physicians before obtaining CXR results [1].",
+       "label": "contradicted",
+       "entailment": 0.0019,
+       "contradiction": 0.9984
+      },
+      {
+       "claim": "Additionally, 61% of ACS cases were not clinically suspected by physicians before obtaining CXR",
+       "label": "unsupported",
+       "entailment": 0.0012,
+       "contradiction": 0.0525
+      },
+      {
+       "claim": "No physical examination findings significantly helped identify ACS [1].",
+       "label": "supported",
+       "entailment": 0.9871,
+       "contradiction": 0.9999
+      }
+     ]
+    },
+    {
+     "answer": "The passages directly support that clinician assessment for acute chest syndrome in febrile patients with sickle cell disease may not be sufficiently accurate, as only 39% of ACS cases were predicted by physicians before obtaining CXR results [1]. Additionally, 61% of ACS cases were not clinically suspected by physicians before obtaining CXR [1].",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "The passages directly support that clinician assessment for acute chest syndrome in febrile patients with sickle cell disease may not be sufficiently accurate, as only 39% of ACS cases were predicted by physicians before obtaining CXR results [1].",
+       "label": "contradicted",
+       "entailment": 0.002,
+       "contradiction": 0.9937
+      },
+      {
+       "claim": "Additionally, 61% of ACS cases were not clinically suspected by physicians before obtaining CXR [1].",
+       "label": "unsupported",
+       "entailment": 0.0027,
+       "contradiction": 0.0217
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Can you deliver accurate tidal volume by manual resuscitator?",
+   "gold": "no",
+   "status": "verified",
+   "attempts": [
+    {
+     "answer": "Manual resuscitators can deliver varying tidal volumes based on the method used and the individual's physical characteristics, as shown by differences in volumes delivered by one-handed, two-handed, and two-handed half-compression methods [1]. However, there is no strong correlation between physical characteristics like hand size and the volume delivered [1].",
+     "verdict": "maybe",
+     "claims": [
+      {
+       "claim": "Manual resuscitators can deliver varying tidal volumes based on the method used and the individual's physical characteristics, as shown by differences in volumes delivered by one-handed, two-handed, and two-handed half-compression methods [1].",
+       "label": "supported",
+       "entailment": 0.9838,
+       "contradiction": 0.998
+      },
+      {
+       "claim": "However, there is no strong correlation between physical characteristics like hand size and the volume delivered [1].",
+       "label": "supported",
+       "entailment": 0.9959,
+       "contradiction": 0.0328
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "question": "Recovery Outcome Measures: Is There a Place for Culture, Attitudes, and Faith?",
+   "gold": "yes",
+   "status": "verified",
+   "attempts": [
+    {
+     "answer": "The study aimed to explore the impact of follow-up phone calls on response rates to a long questionnaire among black and white Seventh-day Adventist church members [5]. The intervention significantly improved response rates among black church members compared to controls, but not among white church members [5].",
+     "verdict": "yes",
+     "claims": [
+      {
+       "claim": "The study aimed to explore the impact of follow-up phone calls on response rates to a long questionnaire among black and white Seventh-day Adventist church members [5].",
+       "label": "supported",
+       "entailment": 0.9983,
+       "contradiction": 0.998
+      },
+      {
+       "claim": "The intervention significantly improved response rates among black church members compared to controls, but not among white church members [5].",
+       "label": "contradicted",
+       "entailment": 0.0009,
+       "contradiction": 0.9983
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

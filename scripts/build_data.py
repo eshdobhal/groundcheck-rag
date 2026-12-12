@@ -1,0 +1,137 @@
+"""Build every dataset file GroundCheck needs, plus data/README.md with real row counts.
+
+Run from the repo root:  python -m scripts.build_data
+"""
+import json
+import random
+
+from datasets import load_dataset
+
+from groundcheck.config import load_config, path, read_jsonl, write_jsonl
+
+CORPUS_SIZE = 20_000
+HALU_DEV_QUESTIONS = 1_000  # held out for tuning the NLI thresholds; the rest is test
+
+
+def abstract_text(ctx: dict) -> str:
+    # Keep the section label (BACKGROUND/METHODS/...) so the structure survives.
+    return " ".join(f"{lab}: {txt}" for lab, txt in zip(ctx["labels"], ctx["contexts"]))
+
+
+def pubmedqa_rows(name: str, cache: str) -> list[dict]:
+    ds = load_dataset("qiaojin/PubMedQA", name, split="train", cache_dir=cache)
+    return [
+        {
+            "doc_id": f"pmid_{r['pubid']}",
+            # PubMedQA has no title field; `question` is usually the article title.
+            # Never index it: for the gold doc it would leak the query.
+            "question": r["question"],
+            "text": abstract_text(r["context"]),
+            "gold_label": r.get("final_decision"),  # only pqa_labeled and pqa_artificial have it
+        }
+        for r in ds
+    ]
+
+
+def build_pubmedqa(cfg: dict, rng: random.Random, out) -> dict:
+    cache = str(path(cfg, "raw_dir") / "hf")
+    labeled = pubmedqa_rows("pqa_labeled", cache)
+    gold_ids = {r["doc_id"] for r in labeled}
+
+    # Distractors: unlabeled + artificial abstracts, deduplicated against the gold set.
+    pool = [r for n in ("pqa_unlabeled", "pqa_artificial") for r in pubmedqa_rows(n, cache)]
+    pool = list({r["doc_id"]: r for r in pool if r["doc_id"] not in gold_ids}.values())
+    rng.shuffle(pool)
+    distractors = pool[: CORPUS_SIZE - len(labeled)]
+
+    corpus = labeled + distractors
+    rng.shuffle(corpus)  # so gold docs aren't clustered at the start
+    n_corpus = write_jsonl(
+        ({k: r[k] for k in ("doc_id", "question", "text")} for r in corpus),
+        out / "corpus.jsonl",
+    )
+    n_q = write_jsonl(
+        (
+            {"qid": r["doc_id"], "question": r["question"],
+             "gold_label": r["gold_label"], "gold_doc_id": r["doc_id"]}
+            for r in labeled
+        ),
+        out / "questions.jsonl",
+    )
+    return {"corpus.jsonl": n_corpus, "questions.jsonl": n_q}
+
+
+def build_halueval(cfg: dict, rng: random.Random, out) -> dict:
+    raw = path(cfg, "raw_dir") / "halueval" / "qa_data.json"
+    items = read_jsonl(raw)
+    order = list(range(len(items)))
+    rng.shuffle(order)
+    dev = set(order[:HALU_DEV_QUESTIONS])
+
+    def rows():
+        for i, it in enumerate(items):
+            split = "dev" if i in dev else "test"
+            for ans, label in ((it["right_answer"], 0), (it["hallucinated_answer"], 1)):
+                yield {"id": f"halu_{i}_{label}", "split": split, "knowledge": it["knowledge"],
+                       "question": it["question"], "answer": ans, "hallucinated": label}
+
+    return {"halueval_qa.jsonl": write_jsonl(rows(), out / "halueval_qa.jsonl")}
+
+
+def build_ragtruth(cfg: dict, out) -> dict:
+    raw = path(cfg, "raw_dir") / "ragtruth"
+    src = {s["source_id"]: s for s in read_jsonl(raw / "source_info.jsonl")}
+
+    def rows():
+        for r in read_jsonl(raw / "response.jsonl"):
+            s = src[r["source_id"]]
+            yield {"id": f"rag_{r['id']}", "task_type": s["task_type"], "split": r["split"],
+                   "model": r["model"], "quality": r["quality"],
+                   "source_info": s["source_info"], "response": r["response"],
+                   "labels": r["labels"], "hallucinated": int(len(r["labels"]) > 0)}
+
+    return {"ragtruth.jsonl": write_jsonl(rows(), out / "ragtruth.jsonl")}
+
+
+DESCRIPTIONS = {
+    "corpus.jsonl": ("Knowledge base: PubMed abstracts to retrieve from. Fields: doc_id, question, text. "
+                     "Only `text` is indexed. Contains all 1,000 labelled abstracts plus random "
+                     "distractors from pqa_unlabeled/pqa_artificial.",
+                     "PubMedQA (qiaojin/PubMedQA on Hugging Face)", "MIT"),
+    "questions.jsonl": ("Answer test set: pqa_labeled. Fields: qid, question, gold_label (yes/no/maybe), gold_doc_id.",
+                        "PubMedQA", "MIT"),
+    "halueval_qa.jsonl": ("Checker test set. Each source item yields 2 rows (correct answer, hallucinated answer). "
+                          "`split`=dev is held out for tuning thresholds; test is for the final report.",
+                          "HaluEval, official GitHub RUCAIBox/HaluEval (qa_data.json)", "MIT"),
+    "ragtruth.jsonl": ("Checker test set with human-labelled hallucination spans (response-level label derived "
+                       "from `labels`). Mixed tasks (QA, Data2txt, Summary); filter on task_type.",
+                       "RAGTruth, official GitHub ParticleMedia/RAGTruth", "MIT"),
+}
+
+
+def write_readme(out, counts: dict) -> None:
+    lines = ["# Data", "",
+             "Generated by `python -m scripts.build_data` (seed in `config.yaml`). Raw downloads in `data/raw/` "
+             "are git-ignored. License of each source was checked on its official GitHub `LICENSE` file.", "",
+             "| File | Rows | Source | License | Description |", "|---|---|---|---|---|"]
+    for name, n in counts.items():
+        desc, src, lic = DESCRIPTIONS[name]
+        lines.append(f"| `{name}` | {n:,} | {src} | {lic} | {desc} |")
+    lines += ["", "Not yet built: `questions_paraphrased.jsonl` (Phase 3, reworded by a local LLM).", ""]
+    (out / "README.md").write_text("\n".join(lines), encoding="utf-8")
+
+
+def main() -> None:
+    cfg = load_config()
+    rng = random.Random(cfg["seed"])
+    out = path(cfg, "data_dir")
+    counts = {}
+    counts |= build_pubmedqa(cfg, rng, out)
+    counts |= build_halueval(cfg, rng, out)
+    counts |= build_ragtruth(cfg, out)
+    write_readme(out, counts)
+    print(json.dumps(counts, indent=2))
+
+
+if __name__ == "__main__":
+    main()
